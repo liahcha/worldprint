@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f8f7f4;
+  --bg-card: #ffffff;
+  --teal-primary: #0d6e7a;
+  --teal-dark: #09525b;
+  --teal-soft: #e6f4f6;
+  --coral-1: #f29b7e;
+  --coral-2: #e86a4a;
+  --coral-3: #c9462c;
+  --living-indigo: #4361ee;
+  --ink-main: #141c21;
+  --ink-muted: #606f78;
+  --border-soft: #e8e5de;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-canvas);
+  color: var(--ink-main);
+  overflow-x: hidden;
+}
+
+@media (min-width: 1024px) {
+  body:not(.mobile-preview-mode) {
+    height: 100vh;
+    overflow: hidden;
+  }
+  body:not(.mobile-preview-mode) #appShell {
+    height: 100vh;
+    overflow: hidden;
+  }
+  body:not(.mobile-preview-mode) #desktopSidebar {
+    height: 100vh;
+    overflow-y: auto;
+  }
+  body:not(.mobile-preview-mode) #mainScrollColumn {
+    height: 100vh;
+    overflow-y: auto;
+  }
+}
+
+/* Mobile Preview Frame on PC */
+body.mobile-preview-mode {
+  background: #161e24;
+  display: flex;
+  justify-content: center;
+  padding: 16px 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+body.mobile-preview-mode #root {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+body.mobile-preview-mode #appShell {
+  width: 408px;
+  max-width: 100vw;
+  height: calc(100vh - 32px);
+  overflow: hidden;
+  background: var(--bg-canvas);
+  border-radius: 34px;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+  border: 6px solid #2a363f;
+  display: flex !important;
+  flex-direction: column;
+}
+
+body.mobile-preview-mode #mainScrollColumn {
+  height: 100%;
+  overflow-y: auto;
+}
+
+/* Interactive World Map */
+.world-map-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  background: radial-gradient(circle at 50% 42%, #f3f9fb 0%, #e3f0f4 100%);
+  touch-action: none;
+  cursor: grab;
+}
+
+.world-map-svg:active {
+  cursor: grabbing;
+}
+
+.country-path {
+  transition: fill 0.18s ease, opacity 0.18s ease, stroke-width 0.18s ease;
+  cursor: pointer;
+}
+
+.country-path:hover {
+  filter: brightness(0.92);
+}
+
+.country-path.selected-country {
+  stroke: #0d6e7a !important;
+  stroke-width: 1.7px !important;
+}
+
+.map-pin {
+  cursor: pointer;
+}
+
+.map-pin-pulse {
+  animation: pinPulse 2.4s infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes pinPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cfd7dd;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a9b7c1;
+}
+
+.pb-safe {
+  padding-bottom: calc(0.5rem + env(safe-area-inset-bottom, 0px));
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.toast-item {
+  animation: toastIn 0.22s ease forwards;
+}

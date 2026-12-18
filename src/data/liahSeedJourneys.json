@@ -1,0 +1,2868 @@
+[
+  {
+    "id": "TRP-001",
+    "tripNo": 1,
+    "title": "일본 · with Sister",
+    "startDate": "2006-08",
+    "endDate": "2006-08",
+    "year": 2006,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Japan"
+    ],
+    "countriesKr": [
+      "일본"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Japan",
+        "countryKr": "일본",
+        "cities": [
+          "Hakata",
+          "Beppu(Oita)",
+          "Shimonoseki(Yamaguchi)"
+        ],
+        "note": "with Sister"
+      }
+    ],
+    "cities": [
+      "Hakata",
+      "Beppu(Oita)",
+      "Shimonoseki(Yamaguchi)"
+    ],
+    "tripType": "Family",
+    "companion": "Sister",
+    "memo": "with Sister",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-002",
+    "tripNo": 2,
+    "title": "캄보디아 · with Mom",
+    "startDate": "2008-01",
+    "endDate": "2008-01",
+    "year": 2008,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Cambodia"
+    ],
+    "countriesKr": [
+      "캄보디아"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Cambodia",
+        "countryKr": "캄보디아",
+        "cities": [
+          "Siem Reap",
+          "Angkor Wat"
+        ],
+        "note": "with Mom"
+      }
+    ],
+    "cities": [
+      "Siem Reap",
+      "Angkor Wat"
+    ],
+    "tripType": "Family",
+    "companion": "Mom",
+    "memo": "with Mom",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-003",
+    "tripNo": 3,
+    "title": "베트남 · 싱가포르 가족여행",
+    "startDate": "2010-09",
+    "endDate": "2010-09",
+    "year": 2010,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Vietnam",
+      "Singapore"
+    ],
+    "countriesKr": [
+      "베트남",
+      "싱가포르"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Vietnam",
+        "countryKr": "베트남",
+        "cities": [
+          "Hanoi",
+          "Ha Rong Bay"
+        ],
+        "note": "with Mom"
+      },
+      {
+        "continent": "Asia",
+        "country": "Singapore",
+        "countryKr": "싱가포르",
+        "cities": [
+          "Singapore"
+        ],
+        "note": "with Mom"
+      }
+    ],
+    "cities": [
+      "Hanoi",
+      "Ha Rong Bay",
+      "Singapore"
+    ],
+    "tripType": "Family",
+    "companion": "Mom",
+    "memo": "with Mom",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-004",
+    "tripNo": 4,
+    "title": "캐나다 · Aurora",
+    "startDate": "2011-01",
+    "endDate": "2011-02",
+    "year": 2011,
+    "continents": [
+      "North America"
+    ],
+    "countries": [
+      "Canada"
+    ],
+    "countriesKr": [
+      "캐나다"
+    ],
+    "stops": [
+      {
+        "continent": "North America",
+        "country": "Canada",
+        "countryKr": "캐나다",
+        "cities": [
+          "Vancouver",
+          "Yellowknife",
+          "Toronto",
+          "Niagara Falls"
+        ],
+        "note": "Aurora / meet JA"
+      }
+    ],
+    "cities": [
+      "Vancouver",
+      "Yellowknife",
+      "Toronto",
+      "Niagara Falls"
+    ],
+    "tripType": "Leisure",
+    "companion": "JA",
+    "memo": "Aurora\nmeet JA",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-005",
+    "tripNo": 5,
+    "title": "이탈리아 등 4개국 자유여행",
+    "startDate": "2011-10",
+    "endDate": "2011-11",
+    "year": 2011,
+    "continents": [
+      "Europe"
+    ],
+    "countries": [
+      "Italy",
+      "Vatican City",
+      "Switzerland",
+      "France"
+    ],
+    "countriesKr": [
+      "이탈리아",
+      "바티칸 시국",
+      "스위스",
+      "프랑스"
+    ],
+    "stops": [
+      {
+        "continent": "Europe",
+        "country": "Italy",
+        "countryKr": "이탈리아",
+        "cities": [
+          "Roma",
+          "Firenze",
+          "Pisa",
+          "Lucca",
+          "Venezia",
+          "Murano Island",
+          "Burano Island",
+          "Trocello Island",
+          "Milano"
+        ],
+        "note": "with JA"
+      },
+      {
+        "continent": "Europe",
+        "country": "Vatican City",
+        "countryKr": "바티칸 시국",
+        "cities": [
+          "Vatican City"
+        ],
+        "note": "with JA"
+      },
+      {
+        "continent": "Europe",
+        "country": "Switzerland",
+        "countryKr": "스위스",
+        "cities": [
+          "Interlaken (Jungfrau)",
+          "Basel"
+        ],
+        "note": "with JA"
+      },
+      {
+        "continent": "Europe",
+        "country": "France",
+        "countryKr": "프랑스",
+        "cities": [
+          "Paris"
+        ],
+        "note": "with JA"
+      }
+    ],
+    "cities": [
+      "Roma",
+      "Firenze",
+      "Pisa",
+      "Lucca",
+      "Venezia",
+      "Murano Island",
+      "Burano Island",
+      "Trocello Island",
+      "Milano",
+      "Vatican City",
+      "Interlaken (Jungfrau)",
+      "Basel",
+      "Paris"
+    ],
+    "tripType": "Leisure",
+    "companion": "JA",
+    "memo": "with JA",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-006",
+    "tripNo": 6,
+    "title": "뉴질랜드 · meet Ina",
+    "startDate": "2012-09",
+    "endDate": "2012-10",
+    "year": 2012,
+    "continents": [
+      "Oceania and Pacific"
+    ],
+    "countries": [
+      "New Zealand"
+    ],
+    "countriesKr": [
+      "뉴질랜드"
+    ],
+    "stops": [
+      {
+        "continent": "Oceania and Pacific",
+        "country": "New Zealand",
+        "countryKr": "뉴질랜드",
+        "cities": [
+          "Auckland",
+          "Waitomo",
+          "Rotorua",
+          "Matamata",
+          "Taupo",
+          "Queenstown",
+          "Arrowtown",
+          "Wanaka",
+          "Lake Tekapo",
+          "Lake Pukaki",
+          "Mt. Cook",
+          "Fiordland - Milford Sound(Te Anau)",
+          "Franz Josef Glacier",
+          "Arthur's Pass",
+          "Christchurch"
+        ],
+        "note": "meet Ina"
+      }
+    ],
+    "cities": [
+      "Auckland",
+      "Waitomo",
+      "Rotorua",
+      "Matamata",
+      "Taupo",
+      "Queenstown",
+      "Arrowtown",
+      "Wanaka",
+      "Lake Tekapo",
+      "Lake Pukaki",
+      "Mt. Cook",
+      "Fiordland - Milford Sound(Te Anau)",
+      "Franz Josef Glacier",
+      "Arthur's Pass",
+      "Christchurch"
+    ],
+    "tripType": "Leisure",
+    "companion": "Ina",
+    "memo": "meet Ina",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-007",
+    "tripNo": 7,
+    "title": "미국 · Biz Trip / - sGen Campus",
+    "startDate": "2013-08",
+    "endDate": "2013-08",
+    "year": 2013,
+    "continents": [
+      "North America"
+    ],
+    "countries": [
+      "USA"
+    ],
+    "countriesKr": [
+      "미국"
+    ],
+    "stops": [
+      {
+        "continent": "North America",
+        "country": "USA",
+        "countryKr": "미국",
+        "cities": [
+          "San Francisco",
+          "San Jose",
+          "San Mateo",
+          "Santa Clara",
+          "Mountain View",
+          "Redwood City",
+          "Palo Alto",
+          "Los Altos",
+          "Stanford",
+          "Cupertino",
+          "Gilroy"
+        ],
+        "note": "Biz Trip / - sGen Campus"
+      }
+    ],
+    "cities": [
+      "San Francisco",
+      "San Jose",
+      "San Mateo",
+      "Santa Clara",
+      "Mountain View",
+      "Redwood City",
+      "Palo Alto",
+      "Los Altos",
+      "Stanford",
+      "Cupertino",
+      "Gilroy"
+    ],
+    "tripType": "Biz Trip",
+    "companion": "",
+    "memo": "Biz Trip / - sGen Campus",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-008",
+    "tripNo": 8,
+    "title": "San Jose 해외 출장",
+    "startDate": "2013-11",
+    "endDate": "2013-11",
+    "year": 2013,
+    "continents": [
+      "North America"
+    ],
+    "countries": [
+      "USA"
+    ],
+    "countriesKr": [
+      "미국"
+    ],
+    "stops": [
+      {
+        "continent": "North America",
+        "country": "USA",
+        "countryKr": "미국",
+        "cities": [
+          "San Jose",
+          "Palo Alto"
+        ],
+        "note": "Biz Trip / - Samsung SDS Technology Forum"
+      }
+    ],
+    "cities": [
+      "San Jose",
+      "Palo Alto"
+    ],
+    "tripType": "Biz Trip",
+    "companion": "",
+    "memo": "Biz Trip / - Samsung SDS Technology Forum",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-009",
+    "tripNo": 9,
+    "title": "중국 · meet Kyesu",
+    "startDate": "2014-02",
+    "endDate": "2014-02",
+    "year": 2014,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "China"
+    ],
+    "countriesKr": [
+      "중국"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "China",
+        "countryKr": "중국",
+        "cities": [
+          "Beijing"
+        ],
+        "note": "meet Kyesu"
+      }
+    ],
+    "cities": [
+      "Beijing"
+    ],
+    "tripType": "Leisure",
+    "companion": "Kyesu",
+    "memo": "meet Kyesu",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-010",
+    "tripNo": 10,
+    "title": "일본 · with Heeeun",
+    "startDate": "2014-03",
+    "endDate": "2014-03",
+    "year": 2014,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Japan"
+    ],
+    "countriesKr": [
+      "일본"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Japan",
+        "countryKr": "일본",
+        "cities": [
+          "Tokyo"
+        ],
+        "note": "with Heeeun"
+      }
+    ],
+    "cities": [
+      "Tokyo"
+    ],
+    "tripType": "Leisure",
+    "companion": "Heeeun",
+    "memo": "with Heeeun",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-011",
+    "tripNo": 11,
+    "title": "미국 · Biz Trip - NYU Stern",
+    "startDate": "2014-07",
+    "endDate": "2014-07",
+    "year": 2014,
+    "continents": [
+      "North America"
+    ],
+    "countries": [
+      "USA"
+    ],
+    "countriesKr": [
+      "미국"
+    ],
+    "stops": [
+      {
+        "continent": "North America",
+        "country": "USA",
+        "countryKr": "미국",
+        "cities": [
+          "New York",
+          "New Jursey"
+        ],
+        "note": "Biz Trip - NYU Stern"
+      }
+    ],
+    "cities": [
+      "New York",
+      "New Jursey"
+    ],
+    "tripType": "Biz Trip",
+    "companion": "",
+    "memo": "Biz Trip - NYU Stern",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-012",
+    "tripNo": 12,
+    "title": "타지키스탄 · 카자흐스탄 봉사 여행",
+    "startDate": "2014-07",
+    "endDate": "2014-08",
+    "year": 2014,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Tajikistan",
+      "Kazakhstan"
+    ],
+    "countriesKr": [
+      "타지키스탄",
+      "카자흐스탄"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Tajikistan",
+        "countryKr": "타지키스탄",
+        "cities": [
+          "Dushanbe",
+          "Kamarob"
+        ],
+        "note": "Volunteer - Good Neighbors"
+      },
+      {
+        "continent": "Asia",
+        "country": "Kazakhstan",
+        "countryKr": "카자흐스탄",
+        "cities": [
+          "Almaty"
+        ],
+        "note": "Volunteer - Good Neighbors"
+      }
+    ],
+    "cities": [
+      "Dushanbe",
+      "Kamarob",
+      "Almaty"
+    ],
+    "tripType": "Volunteer",
+    "companion": "",
+    "memo": "Volunteer - Good Neighbors",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-013",
+    "tripNo": 13,
+    "title": "일본 · with Jinuk",
+    "startDate": "2014-10",
+    "endDate": "2014-10",
+    "year": 2014,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Japan"
+    ],
+    "countriesKr": [
+      "일본"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Japan",
+        "countryKr": "일본",
+        "cities": [
+          "Hakata",
+          "Yufuin(Oita)"
+        ],
+        "note": "with Jinuk"
+      }
+    ],
+    "cities": [
+      "Hakata",
+      "Yufuin(Oita)"
+    ],
+    "tripType": "Leisure",
+    "companion": "Jinuk",
+    "memo": "with Jinuk",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-014",
+    "tripNo": 14,
+    "title": "남아프리카공화국 등 5개국 자유여행",
+    "startDate": "2014-12",
+    "endDate": "2015-01",
+    "year": 2014,
+    "continents": [
+      "Africa"
+    ],
+    "countries": [
+      "South Africa",
+      "Zambia",
+      "Zimbabwe",
+      "Botswana",
+      "Namibia"
+    ],
+    "countriesKr": [
+      "남아프리카공화국",
+      "잠비아",
+      "짐바브웨",
+      "보츠와나",
+      "나미비아"
+    ],
+    "stops": [
+      {
+        "continent": "Africa",
+        "country": "South Africa",
+        "countryKr": "남아프리카공화국",
+        "cities": [
+          "Johannesburg"
+        ],
+        "note": "Summer Christmas"
+      },
+      {
+        "continent": "Africa",
+        "country": "Zambia",
+        "countryKr": "잠비아",
+        "cities": [
+          "Livingstone"
+        ],
+        "note": "G Adventures"
+      },
+      {
+        "continent": "Africa",
+        "country": "Zimbabwe",
+        "countryKr": "짐바브웨",
+        "cities": [
+          "Victoria Falls"
+        ],
+        "note": "G Adventures"
+      },
+      {
+        "continent": "Africa",
+        "country": "Botswana",
+        "countryKr": "보츠와나",
+        "cities": [
+          "Chobe River",
+          "Gweta",
+          "Maun",
+          "Okavango Delta",
+          "Kalahari (Ghanzi)"
+        ],
+        "note": "G Adventures"
+      },
+      {
+        "continent": "Africa",
+        "country": "Namibia",
+        "countryKr": "나미비아",
+        "cities": [
+          "Windhoek"
+        ],
+        "note": "G Adventures"
+      }
+    ],
+    "cities": [
+      "Johannesburg",
+      "Livingstone",
+      "Victoria Falls",
+      "Chobe River",
+      "Gweta",
+      "Maun",
+      "Okavango Delta",
+      "Kalahari (Ghanzi)",
+      "Windhoek"
+    ],
+    "tripType": "Leisure",
+    "companion": "",
+    "memo": "Summer Christmas\nG Adventures",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-015",
+    "tripNo": 15,
+    "title": "일본 · with Hyo-Gyeomm, Sun-mi",
+    "startDate": "2015-05",
+    "endDate": "2015-05",
+    "year": 2015,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Japan"
+    ],
+    "countriesKr": [
+      "일본"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Japan",
+        "countryKr": "일본",
+        "cities": [
+          "Tateyama",
+          "Kanajawa",
+          "Shirakawa",
+          "(Tateyama kurobe alpine route)"
+        ],
+        "note": "with Hyo-Gyeomm, Sun-mi"
+      }
+    ],
+    "cities": [
+      "Tateyama",
+      "Kanajawa",
+      "Shirakawa",
+      "(Tateyama kurobe alpine route)"
+    ],
+    "tripType": "Leisure",
+    "companion": "Hyo-Gyeomm, Sun-mi",
+    "memo": "with Hyo-Gyeomm, Sun-mi",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-016",
+    "tripNo": 16,
+    "title": "방글라데시 · Volunteer - Good Neighbors",
+    "startDate": "2015-07",
+    "endDate": "2015-07",
+    "year": 2015,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Bangladesh"
+    ],
+    "countriesKr": [
+      "방글라데시"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Bangladesh",
+        "countryKr": "방글라데시",
+        "cities": [
+          "Bangladesh"
+        ],
+        "note": "Volunteer - Good Neighbors"
+      }
+    ],
+    "cities": [
+      "Bangladesh"
+    ],
+    "tripType": "Volunteer",
+    "companion": "",
+    "memo": "Volunteer - Good Neighbors",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-017",
+    "tripNo": 17,
+    "title": "홍콩 · 마카오 자유여행",
+    "startDate": "2015-09",
+    "endDate": "2015-09",
+    "year": 2015,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Hong Kong",
+      "Macau"
+    ],
+    "countriesKr": [
+      "홍콩",
+      "마카오"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Hong Kong",
+        "countryKr": "홍콩",
+        "cities": [
+          "Hong Kong"
+        ],
+        "note": "meet Abbie"
+      },
+      {
+        "continent": "Asia",
+        "country": "Macau",
+        "countryKr": "마카오",
+        "cities": [
+          "Macau"
+        ],
+        "note": ""
+      }
+    ],
+    "cities": [
+      "Hong Kong",
+      "Macau"
+    ],
+    "tripType": "Leisure",
+    "companion": "Abbie",
+    "memo": "meet Abbie",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-018",
+    "tripNo": 18,
+    "title": "페루 · 에콰도르 남미 여행 (멕시코 경유)",
+    "startDate": "2015-12",
+    "endDate": "2015-12",
+    "year": 2015,
+    "continents": [
+      "North America",
+      "South America"
+    ],
+    "countries": [
+      "Mexico",
+      "Peru",
+      "Ecuador"
+    ],
+    "countriesKr": [
+      "멕시코",
+      "페루",
+      "에콰도르"
+    ],
+    "stops": [
+      {
+        "continent": "North America",
+        "country": "Mexico",
+        "countryKr": "멕시코",
+        "cities": [
+          "Mexico City"
+        ],
+        "note": "Stop over"
+      },
+      {
+        "continent": "South America",
+        "country": "Peru",
+        "countryKr": "페루",
+        "cities": [
+          "Lima",
+          "Cusco",
+          "Nasca",
+          "Ica"
+        ],
+        "note": "Inca, Machu Picchu / meet Jongsong Kim"
+      },
+      {
+        "continent": "South America",
+        "country": "Ecuador",
+        "countryKr": "에콰도르",
+        "cities": [
+          "Quito",
+          "Galapagos - Santa Cruz Island",
+          "Isbela Island",
+          "Floreana Island",
+          "Amazon - Cuyabeno Wildlife Reserve"
+        ],
+        "note": "Galapagos Camping, / Amazon Cuyabeno"
+      }
+    ],
+    "cities": [
+      "Mexico City",
+      "Lima",
+      "Cusco",
+      "Nasca",
+      "Ica",
+      "Quito",
+      "Galapagos - Santa Cruz Island",
+      "Isbela Island",
+      "Floreana Island",
+      "Amazon - Cuyabeno Wildlife Reserve"
+    ],
+    "tripType": "Leisure",
+    "companion": "Jongsong Kim",
+    "memo": "Stop over\nInca, Machu Picchu / meet Jongsong Kim\nGalapagos Camping, / Amazon Cuyabeno",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-019",
+    "tripNo": 19,
+    "title": "Cebu city 다이빙 여행",
+    "startDate": "2016-04",
+    "endDate": "2016-04",
+    "year": 2016,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Philippines"
+    ],
+    "countriesKr": [
+      "필리핀"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Philippines",
+        "countryKr": "필리핀",
+        "cities": [
+          "Cebu city",
+          "Bohol"
+        ],
+        "note": "Scuba diving (AOW) at Bubblerider Dive"
+      }
+    ],
+    "cities": [
+      "Cebu city",
+      "Bohol"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "",
+    "memo": "Scuba diving (AOW) at Bubblerider Dive",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-020",
+    "tripNo": 20,
+    "title": "Cebu city 다이빙 여행",
+    "startDate": "2016-07",
+    "endDate": "2016-07",
+    "year": 2016,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Philippines"
+    ],
+    "countriesKr": [
+      "필리핀"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Philippines",
+        "countryKr": "필리핀",
+        "cities": [
+          "Cebu city",
+          "Bohol"
+        ],
+        "note": "Scuba diving (Nitrox) w/Bomee, Sujung, SA Park at Bubblerider Dive"
+      }
+    ],
+    "cities": [
+      "Cebu city",
+      "Bohol"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "Bomee, Sujung, SA Park",
+    "memo": "Scuba diving (Nitrox) w/Bomee, Sujung, SA Park at Bubblerider Dive",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-021",
+    "tripNo": 21,
+    "title": "미국 등 3개국 해외 출장",
+    "startDate": "2016-07",
+    "endDate": "2016-10",
+    "year": 2016,
+    "continents": [
+      "North America"
+    ],
+    "countries": [
+      "USA",
+      "Mexico",
+      "Canada"
+    ],
+    "countriesKr": [
+      "미국",
+      "멕시코",
+      "캐나다"
+    ],
+    "stops": [
+      {
+        "continent": "North America",
+        "country": "USA",
+        "countryKr": "미국",
+        "cities": [
+          "San Francisco",
+          "San Jose",
+          "Detroit",
+          "Las Vegas",
+          "Grand Canyon",
+          "Antelope Canyon",
+          "Horseshoe Bend",
+          "Washington DC (District of Columbia)",
+          "Seattle"
+        ],
+        "note": "Silicon Valley Exchange Program"
+      },
+      {
+        "continent": "North America",
+        "country": "Mexico",
+        "countryKr": "멕시코",
+        "cities": [
+          "Cancun",
+          "Playa del Carmen",
+          "Cozumel Island",
+          "Chichen Itza"
+        ],
+        "note": "Scuba diving (Sidemount) at Cenote Xperience"
+      },
+      {
+        "continent": "North America",
+        "country": "Canada",
+        "countryKr": "캐나다",
+        "cities": [
+          "Montreal",
+          "Quebec City"
+        ],
+        "note": "Biz Trip - IEEE Conference"
+      }
+    ],
+    "cities": [
+      "San Francisco",
+      "San Jose",
+      "Detroit",
+      "Las Vegas",
+      "Grand Canyon",
+      "Antelope Canyon",
+      "Horseshoe Bend",
+      "Washington DC (District of Columbia)",
+      "Seattle",
+      "Cancun",
+      "Playa del Carmen",
+      "Cozumel Island",
+      "Chichen Itza",
+      "Montreal",
+      "Quebec City"
+    ],
+    "tripType": "Biz Trip",
+    "companion": "",
+    "memo": "Silicon Valley Exchange Program\nScuba diving (Sidemount) at Cenote Xperience\nBiz Trip - IEEE Conference",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-022",
+    "tripNo": 22,
+    "title": "Lang tang himalaya 클라이밍·트레킹",
+    "startDate": "2016-10",
+    "endDate": "2016-11",
+    "year": 2016,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Nepal"
+    ],
+    "countriesKr": [
+      "네팔"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Nepal",
+        "countryKr": "네팔",
+        "cities": [
+          "Lang tang himalaya",
+          "Kyanjin-Gompa",
+          "Kathmandu"
+        ],
+        "note": "Ganja-La Peak summit / w/ Kolon Alpine School"
+      }
+    ],
+    "cities": [
+      "Lang tang himalaya",
+      "Kyanjin-Gompa",
+      "Kathmandu"
+    ],
+    "tripType": "Climbing & Trekking",
+    "companion": "Kolon Alpine School",
+    "memo": "Ganja-La Peak summit / w/ Kolon Alpine School",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-023",
+    "tripNo": 23,
+    "title": "Pucket 다이빙 여행",
+    "startDate": "2017-02",
+    "endDate": "2017-02",
+    "year": 2017,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Thailand"
+    ],
+    "countriesKr": [
+      "태국"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Thailand",
+        "countryKr": "태국",
+        "cities": [
+          "Pucket",
+          "Similan Island",
+          "Similan NP",
+          "Krabi - Tonsai",
+          "Railay",
+          "PhraNang beach",
+          "Bangkok"
+        ],
+        "note": "Scuba diving - Similan Liveaboard (Mv. Hallelujah) w/ Bomee, Sujung, SA Park / Rock Climbing (DWS) w/ Youngmin Choi, Young Yang"
+      }
+    ],
+    "cities": [
+      "Pucket",
+      "Similan Island",
+      "Similan NP",
+      "Krabi - Tonsai",
+      "Railay",
+      "PhraNang beach",
+      "Bangkok"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "Bomee, Sujung, SA Park, Youngmin Choi, Young Yang",
+    "memo": "Scuba diving - Similan Liveaboard (Mv. Hallelujah) w/ Bomee, Sujung, SA Park\nRock Climbing (DWS) w/ Youngmin Choi, Young Yang",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-024",
+    "tripNo": 24,
+    "title": "Đồng Tháp 봉사 여행",
+    "startDate": "2017-07",
+    "endDate": "2017-07",
+    "year": 2017,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Vietnam"
+    ],
+    "countriesKr": [
+      "베트남"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Vietnam",
+        "countryKr": "베트남",
+        "cities": [
+          "Đồng Tháp",
+          "Ho Chi Minh"
+        ],
+        "note": "Volunteer - Habitat, GV Team Leader"
+      }
+    ],
+    "cities": [
+      "Đồng Tháp",
+      "Ho Chi Minh"
+    ],
+    "tripType": "Volunteer",
+    "companion": "",
+    "memo": "Volunteer - Habitat, GV Team Leader",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-025",
+    "tripNo": 25,
+    "title": "일본 · Travie reporter - Saga expedition",
+    "startDate": "2017-10",
+    "endDate": "2017-10",
+    "year": 2017,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Japan"
+    ],
+    "countriesKr": [
+      "일본"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Japan",
+        "countryKr": "일본",
+        "cities": [
+          "Saga",
+          "Karatsu",
+          "Ookawachiyama",
+          "Dakeo",
+          "Ureshino",
+          "Kashima",
+          "Tara"
+        ],
+        "note": "Travie reporter - Saga expedition"
+      }
+    ],
+    "cities": [
+      "Saga",
+      "Karatsu",
+      "Ookawachiyama",
+      "Dakeo",
+      "Ureshino",
+      "Kashima",
+      "Tara"
+    ],
+    "tripType": "Press / Reporter",
+    "companion": "",
+    "memo": "Travie reporter - Saga expedition",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-026",
+    "tripNo": 26,
+    "title": "이집트 · 튀르키예 다이빙 여행",
+    "startDate": "2017-12",
+    "endDate": "2018-01",
+    "year": 2017,
+    "continents": [
+      "Africa",
+      "Asia"
+    ],
+    "countries": [
+      "Egypt",
+      "Turkey"
+    ],
+    "countriesKr": [
+      "이집트",
+      "튀르키예"
+    ],
+    "stops": [
+      {
+        "continent": "Africa",
+        "country": "Egypt",
+        "countryKr": "이집트",
+        "cities": [
+          "Cairo",
+          "Hurghada",
+          "Sharm El Sheikh",
+          "Dahab",
+          "Wadi-Qnai"
+        ],
+        "note": "Scuba diving - Redsea Liveaboard (Mv. Emperor Elite) / Rock climbing at Wadi-Qnai / Mt. Sinai Summit"
+      },
+      {
+        "continent": "Asia",
+        "country": "Turkey",
+        "countryKr": "튀르키예",
+        "cities": [
+          "Istanbul"
+        ],
+        "note": "Stopover"
+      }
+    ],
+    "cities": [
+      "Cairo",
+      "Hurghada",
+      "Sharm El Sheikh",
+      "Dahab",
+      "Wadi-Qnai",
+      "Istanbul"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "",
+    "memo": "Scuba diving - Redsea Liveaboard (Mv. Emperor Elite) / Rock climbing at Wadi-Qnai / Mt. Sinai Summit\nStopover",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-027",
+    "tripNo": 27,
+    "title": "Taipei 클라이밍·트레킹",
+    "startDate": "2018-05",
+    "endDate": "2018-05",
+    "year": 2018,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Taiwan"
+    ],
+    "countriesKr": [
+      "대만"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Taiwan",
+        "countryKr": "대만",
+        "cities": [
+          "Taipei",
+          "Long Dong",
+          "Jioufen"
+        ],
+        "note": "Rock climbing at w/ Daewon Bae at Long Dong (Dragon Cave)"
+      }
+    ],
+    "cities": [
+      "Taipei",
+      "Long Dong",
+      "Jioufen"
+    ],
+    "tripType": "Climbing & Trekking",
+    "companion": "Daewon Bae",
+    "memo": "Rock climbing at w/ Daewon Bae at Long Dong (Dragon Cave)",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-028",
+    "tripNo": 28,
+    "title": "Qingdao 클라이밍·트레킹",
+    "startDate": "2018-06",
+    "endDate": "2018-06",
+    "year": 2018,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "China"
+    ],
+    "countriesKr": [
+      "중국"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "China",
+        "countryKr": "중국",
+        "cities": [
+          "Qingdao"
+        ],
+        "note": "Rock climbing at Huangshan w/ Daewon Bae, Wonil Choi"
+      }
+    ],
+    "cities": [
+      "Qingdao"
+    ],
+    "tripType": "Climbing & Trekking",
+    "companion": "Daewon Bae, Wonil Choi",
+    "memo": "Rock climbing at Huangshan w/ Daewon Bae, Wonil Choi",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-029",
+    "tripNo": 29,
+    "title": "Siem Reap 봉사 여행",
+    "startDate": "2018-07",
+    "endDate": "2018-07",
+    "year": 2018,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Cambodia"
+    ],
+    "countriesKr": [
+      "캄보디아"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Cambodia",
+        "countryKr": "캄보디아",
+        "cities": [
+          "Siem Reap"
+        ],
+        "note": "Volunteer - Habitat, GV Team Leader"
+      }
+    ],
+    "cities": [
+      "Siem Reap"
+    ],
+    "tripType": "Volunteer",
+    "companion": "",
+    "memo": "Volunteer - Habitat, GV Team Leader",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-030",
+    "tripNo": 30,
+    "title": "San Diego 클라이밍·트레킹",
+    "startDate": "2018-08",
+    "endDate": "2018-08",
+    "year": 2018,
+    "continents": [
+      "North America"
+    ],
+    "countries": [
+      "USA"
+    ],
+    "countriesKr": [
+      "미국"
+    ],
+    "stops": [
+      {
+        "continent": "North America",
+        "country": "USA",
+        "countryKr": "미국",
+        "cities": [
+          "San Diego"
+        ],
+        "note": "Biz Trip - Gartner Catalyst Conference / Rock climbing @ Mission Trails RP"
+      }
+    ],
+    "cities": [
+      "San Diego"
+    ],
+    "tripType": "Climbing & Trekking",
+    "companion": "",
+    "memo": "Biz Trip - Gartner Catalyst Conference / Rock climbing @ Mission Trails RP",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-031",
+    "tripNo": 31,
+    "title": "대만 · Travie reporter - Penghu Marathon",
+    "startDate": "2018-11",
+    "endDate": "2018-11",
+    "year": 2018,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Taiwan"
+    ],
+    "countriesKr": [
+      "대만"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Taiwan",
+        "countryKr": "대만",
+        "cities": [
+          "Taipei",
+          "Penghu"
+        ],
+        "note": "Travie reporter - Penghu Marathon"
+      }
+    ],
+    "cities": [
+      "Taipei",
+      "Penghu"
+    ],
+    "tripType": "Press / Reporter",
+    "companion": "",
+    "memo": "Travie reporter - Penghu Marathon",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-032",
+    "tripNo": 32,
+    "title": "탄자니아 등 3개국 클라이밍·트레킹",
+    "startDate": "2018-12",
+    "endDate": "2018-12",
+    "year": 2018,
+    "continents": [
+      "Africa"
+    ],
+    "countries": [
+      "Tanzania",
+      "Kenya",
+      "Ethiopia"
+    ],
+    "countriesKr": [
+      "탄자니아",
+      "케냐",
+      "에티오피아"
+    ],
+    "stops": [
+      {
+        "continent": "Africa",
+        "country": "Tanzania",
+        "countryKr": "탄자니아",
+        "cities": [
+          "Arusha",
+          "Kilimanjaro NP",
+          "Serengeti NP"
+        ],
+        "note": "Mt. Kilimanzaro (5,895m) summit w/ Hasub Shin"
+      },
+      {
+        "continent": "Africa",
+        "country": "Kenya",
+        "countryKr": "케냐",
+        "cities": [
+          "Nirobi"
+        ],
+        "note": "Rock Climbing @ Hell's gate NP"
+      },
+      {
+        "continent": "Africa",
+        "country": "Ethiopia",
+        "countryKr": "에티오피아",
+        "cities": [
+          "Addis Ababa"
+        ],
+        "note": "Stopover"
+      }
+    ],
+    "cities": [
+      "Arusha",
+      "Kilimanjaro NP",
+      "Serengeti NP",
+      "Nirobi",
+      "Addis Ababa"
+    ],
+    "tripType": "Climbing & Trekking",
+    "companion": "Hasub Shin",
+    "memo": "Mt. Kilimanzaro (5,895m) summit w/ Hasub Shin\nRock Climbing @ Hell's gate NP\nStopover",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-033",
+    "tripNo": 33,
+    "title": "Manila 다이빙 여행",
+    "startDate": "2019-02",
+    "endDate": "2019-02",
+    "year": 2019,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Philippines"
+    ],
+    "countriesKr": [
+      "필리핀"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Philippines",
+        "countryKr": "필리핀",
+        "cities": [
+          "Manila",
+          "Cebu",
+          "Bohol"
+        ],
+        "note": "Scuba diving w/Yeonwoo Lee at Bubblerider Dive"
+      }
+    ],
+    "cities": [
+      "Manila",
+      "Cebu",
+      "Bohol"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "Yeonwoo Lee",
+    "memo": "Scuba diving w/Yeonwoo Lee at Bubblerider Dive",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-034",
+    "tripNo": 34,
+    "title": "Qingdao 클라이밍·트레킹",
+    "startDate": "2019-03",
+    "endDate": "2019-03",
+    "year": 2019,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "China"
+    ],
+    "countriesKr": [
+      "중국"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "China",
+        "countryKr": "중국",
+        "cities": [
+          "Qingdao"
+        ],
+        "note": "Rock climbing at Huangshan w/ Kolon Alpine School Instructors"
+      }
+    ],
+    "cities": [
+      "Qingdao"
+    ],
+    "tripType": "Climbing & Trekking",
+    "companion": "Kolon Alpine School Instructors",
+    "memo": "Rock climbing at Huangshan w/ Kolon Alpine School Instructors",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-035",
+    "tripNo": 35,
+    "title": "Shanghai 봉사 여행",
+    "startDate": "2019-07",
+    "endDate": "2019-07",
+    "year": 2019,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "China"
+    ],
+    "countriesKr": [
+      "중국"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "China",
+        "countryKr": "중국",
+        "cities": [
+          "Shanghai"
+        ],
+        "note": "Volunteer - Habitat, GV Team Leader"
+      }
+    ],
+    "cities": [
+      "Shanghai"
+    ],
+    "tripType": "Volunteer",
+    "companion": "",
+    "memo": "Volunteer - Habitat, GV Team Leader",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-036",
+    "tripNo": 36,
+    "title": "미국 · Biz Trip - E&P DMS Support",
+    "startDate": "2019-09",
+    "endDate": "2019-09",
+    "year": 2019,
+    "continents": [
+      "North America"
+    ],
+    "countries": [
+      "USA"
+    ],
+    "countriesKr": [
+      "미국"
+    ],
+    "stops": [
+      {
+        "continent": "North America",
+        "country": "USA",
+        "countryKr": "미국",
+        "cities": [
+          "Houston",
+          "San Francisco",
+          "San Ramon",
+          "Mountain View"
+        ],
+        "note": "Biz Trip - E&P DMS Support / Hiking at Muir Woods NM, Mount Diablo"
+      }
+    ],
+    "cities": [
+      "Houston",
+      "San Francisco",
+      "San Ramon",
+      "Mountain View"
+    ],
+    "tripType": "Biz Trip",
+    "companion": "",
+    "memo": "Biz Trip - E&P DMS Support\nHiking at Muir Woods NM, Mount Diablo",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-037",
+    "tripNo": 37,
+    "title": "Kota Kinabalu 클라이밍·트레킹",
+    "startDate": "2019-12",
+    "endDate": "2019-12",
+    "year": 2019,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Malaysia"
+    ],
+    "countriesKr": [
+      "말레이시아"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Malaysia",
+        "countryKr": "말레이시아",
+        "cities": [
+          "Kota Kinabalu",
+          "Gunung Mulu NP"
+        ],
+        "note": "Mt. Kinabalu (4,102m) Summit w / Daewon Bae / Guning Api (1,710m) Pinnacle"
+      }
+    ],
+    "cities": [
+      "Kota Kinabalu",
+      "Gunung Mulu NP"
+    ],
+    "tripType": "Climbing & Trekking",
+    "companion": "Daewon Bae / Guning Api (1, 710m) Pinnacle",
+    "memo": "Mt. Kinabalu (4,102m) Summit w / Daewon Bae / Guning Api (1,710m) Pinnacle",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-038",
+    "tripNo": 38,
+    "title": "북마리아나 제도 (사이판) 등 3개국 다이빙 여행",
+    "startDate": "2020-01",
+    "endDate": "2020-01",
+    "year": 2020,
+    "continents": [
+      "Oceania and Pacific",
+      "Asia"
+    ],
+    "countries": [
+      "Northern Mariana Islands",
+      "Guam",
+      "Japan"
+    ],
+    "countriesKr": [
+      "북마리아나 제도 (사이판)",
+      "괌",
+      "일본"
+    ],
+    "stops": [
+      {
+        "continent": "Oceania and Pacific",
+        "country": "Northern Mariana Islands",
+        "countryKr": "북마리아나 제도 (사이판)",
+        "cities": [
+          "Saipan"
+        ],
+        "note": "Scuba diving w/ saipan diving"
+      },
+      {
+        "continent": "Oceania and Pacific",
+        "country": "Guam",
+        "countryKr": "괌",
+        "cities": [
+          "Guam"
+        ],
+        "note": "Family Trip, Snap photo / Scuba diving at mac jay"
+      },
+      {
+        "continent": "Asia",
+        "country": "Japan",
+        "countryKr": "일본",
+        "cities": [
+          "Nagoya"
+        ],
+        "note": "Rock climbing at Nagoya"
+      }
+    ],
+    "cities": [
+      "Saipan",
+      "Guam",
+      "Nagoya"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "saipan diving, Family",
+    "memo": "Scuba diving w/ saipan diving\nFamily Trip, Snap photo / Scuba diving at mac jay\nRock climbing at Nagoya",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-039",
+    "tripNo": 39,
+    "title": "일본 · Family Trip",
+    "startDate": "2023-06",
+    "endDate": "2023-06",
+    "year": 2023,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Japan"
+    ],
+    "countriesKr": [
+      "일본"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Japan",
+        "countryKr": "일본",
+        "cities": [
+          "Tokyo"
+        ],
+        "note": "Family Trip"
+      }
+    ],
+    "cities": [
+      "Tokyo"
+    ],
+    "tripType": "Family",
+    "companion": "Family",
+    "memo": "Family Trip",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-040",
+    "tripNo": 40,
+    "title": "필리핀 · Scuba diving 100 logs at Club J",
+    "startDate": "2023-09",
+    "endDate": "2023-09",
+    "year": 2023,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Philippines"
+    ],
+    "countriesKr": [
+      "필리핀"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Philippines",
+        "countryKr": "필리핀",
+        "cities": [
+          "Manila",
+          "Mabini (Anilao)"
+        ],
+        "note": "Scuba diving 100 logs at Club J"
+      }
+    ],
+    "cities": [
+      "Manila",
+      "Mabini (Anilao)"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "",
+    "memo": "Scuba diving 100 logs at Club J",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-041",
+    "tripNo": 41,
+    "title": "필리핀 · Scuba diving at Paradive",
+    "startDate": "2023-11",
+    "endDate": "2023-11",
+    "year": 2023,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Philippines"
+    ],
+    "countriesKr": [
+      "필리핀"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Philippines",
+        "countryKr": "필리핀",
+        "cities": [
+          "Malapascua island"
+        ],
+        "note": "Scuba diving at Paradive"
+      }
+    ],
+    "cities": [
+      "Malapascua island"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "",
+    "memo": "Scuba diving at Paradive",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-042",
+    "tripNo": 42,
+    "title": "필리핀 · Scuba diving at Club J",
+    "startDate": "2023-12",
+    "endDate": "2023-12",
+    "year": 2023,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Philippines"
+    ],
+    "countriesKr": [
+      "필리핀"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Philippines",
+        "countryKr": "필리핀",
+        "cities": [
+          "Manila",
+          "Mabini (Anilao)"
+        ],
+        "note": "Scuba diving at Club J"
+      }
+    ],
+    "cities": [
+      "Manila",
+      "Mabini (Anilao)"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "",
+    "memo": "Scuba diving at Club J",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-043",
+    "tripNo": 43,
+    "title": "필리핀 · Scuba diving at Paradise",
+    "startDate": "2024-04",
+    "endDate": "2024-04",
+    "year": 2024,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Philippines"
+    ],
+    "countriesKr": [
+      "필리핀"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Philippines",
+        "countryKr": "필리핀",
+        "cities": [
+          "Sabang Beach",
+          "Puerto Galera"
+        ],
+        "note": "Scuba diving at Paradise"
+      }
+    ],
+    "cities": [
+      "Sabang Beach",
+      "Puerto Galera"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "",
+    "memo": "Scuba diving at Paradise",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-044",
+    "tripNo": 44,
+    "title": "Okinawa 다이빙 여행",
+    "startDate": "2024-05",
+    "endDate": "2024-05",
+    "year": 2024,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Japan"
+    ],
+    "countriesKr": [
+      "일본"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Japan",
+        "countryKr": "일본",
+        "cities": [
+          "Okinawa",
+          "Aguni Island"
+        ],
+        "note": "Scuba diving w/ In to the Blue at Hong-Star Dive"
+      }
+    ],
+    "cities": [
+      "Okinawa",
+      "Aguni Island"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "In to the Blue",
+    "memo": "Scuba diving w/ In to the Blue at Hong-Star Dive",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-045",
+    "tripNo": 45,
+    "title": "Manila 다이빙 여행",
+    "startDate": "2024-06",
+    "endDate": "2024-06",
+    "year": 2024,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Philippines"
+    ],
+    "countriesKr": [
+      "필리핀"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Philippines",
+        "countryKr": "필리핀",
+        "cities": [
+          "Manila",
+          "Batangas"
+        ],
+        "note": "Scuba diving at Dive X (Macro) w/ RURUKA"
+      }
+    ],
+    "cities": [
+      "Manila",
+      "Batangas"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "RURUKA",
+    "memo": "Scuba diving at Dive X (Macro) w/ RURUKA",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-046",
+    "tripNo": 46,
+    "title": "인도네시아 · Scuba diving at Reflex Divers",
+    "startDate": "2024-08",
+    "endDate": "2024-08",
+    "year": 2024,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Indonesia"
+    ],
+    "countriesKr": [
+      "인도네시아"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Indonesia",
+        "countryKr": "인도네시아",
+        "cities": [
+          "Bali",
+          "Nusa Penida",
+          "Jakarta",
+          "Komodo NP",
+          "Labuan Bajo"
+        ],
+        "note": "Scuba diving at Reflex Divers / Scuba diving - Komodo Liveaboard (MV. Akomo Isseki)"
+      }
+    ],
+    "cities": [
+      "Bali",
+      "Nusa Penida",
+      "Jakarta",
+      "Komodo NP",
+      "Labuan Bajo"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "",
+    "memo": "Scuba diving at Reflex Divers\nScuba diving - Komodo Liveaboard (MV. Akomo Isseki)",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-047",
+    "tripNo": 47,
+    "title": "Moalboal 다이빙 여행",
+    "startDate": "2024-09",
+    "endDate": "2024-09",
+    "year": 2024,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Philippines"
+    ],
+    "countriesKr": [
+      "필리핀"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Philippines",
+        "countryKr": "필리핀",
+        "cities": [
+          "Moalboal"
+        ],
+        "note": "Scuba diving at M.B Ocean Blue w/ RURUKA"
+      }
+    ],
+    "cities": [
+      "Moalboal"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "RURUKA",
+    "memo": "Scuba diving at M.B Ocean Blue w/ RURUKA",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-048",
+    "tripNo": 48,
+    "title": "일본 · Scuba diving w/ Jae @Hongstar",
+    "startDate": "2024-12",
+    "endDate": "2024-12",
+    "year": 2024,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Japan"
+    ],
+    "countriesKr": [
+      "일본"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Japan",
+        "countryKr": "일본",
+        "cities": [
+          "Yonaguni",
+          "Okinawa"
+        ],
+        "note": "Scuba diving w/ Jae @Hongstar"
+      }
+    ],
+    "cities": [
+      "Yonaguni",
+      "Okinawa"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "Jae",
+    "memo": "Scuba diving w/ Jae @Hongstar",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-049",
+    "tripNo": 49,
+    "title": "Male 다이빙 여행",
+    "startDate": "2025-01",
+    "endDate": "2025-01",
+    "year": 2025,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Maldives"
+    ],
+    "countriesKr": [
+      "몰디브"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Maldives",
+        "countryKr": "몰디브",
+        "cities": [
+          "Male"
+        ],
+        "note": "Scuba diving - Liveaboard (Mv. Blue)"
+      }
+    ],
+    "cities": [
+      "Male"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "",
+    "memo": "Scuba diving - Liveaboard (Mv. Blue)",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-050",
+    "tripNo": 50,
+    "title": "일본 · Whale swimming w/ Jae @Hongstar",
+    "startDate": "2025-03",
+    "endDate": "2025-03",
+    "year": 2025,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Japan"
+    ],
+    "countriesKr": [
+      "일본"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Japan",
+        "countryKr": "일본",
+        "cities": [
+          "Okinawa"
+        ],
+        "note": "Whale swimming w/ Jae @Hongstar"
+      }
+    ],
+    "cities": [
+      "Okinawa"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "Jae",
+    "memo": "Whale swimming w/ Jae @Hongstar",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-051",
+    "tripNo": 51,
+    "title": "필리핀 · Freediving w/ Jae @freepanglao",
+    "startDate": "2025-05",
+    "endDate": "2025-05",
+    "year": 2025,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Philippines"
+    ],
+    "countriesKr": [
+      "필리핀"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Philippines",
+        "countryKr": "필리핀",
+        "cities": [
+          "Bohol"
+        ],
+        "note": "Freediving w/ Jae @freepanglao"
+      }
+    ],
+    "cities": [
+      "Bohol"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "Jae",
+    "memo": "Freediving w/ Jae @freepanglao",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-052",
+    "tripNo": 52,
+    "title": "중국 · 백두산 Family trip",
+    "startDate": "2025-07",
+    "endDate": "2025-07",
+    "year": 2025,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "China"
+    ],
+    "countriesKr": [
+      "중국"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "China",
+        "countryKr": "중국",
+        "cities": [
+          "Yanji"
+        ],
+        "note": "백두산 Family trip"
+      }
+    ],
+    "cities": [
+      "Yanji"
+    ],
+    "tripType": "Family",
+    "companion": "Family",
+    "memo": "백두산 Family trip",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-053",
+    "tripNo": 53,
+    "title": "프랑스령 폴리네시아 · Humpback whales w/ JAE",
+    "startDate": "2025-10",
+    "endDate": "2025-10",
+    "year": 2025,
+    "continents": [
+      "Oceania and Pacific"
+    ],
+    "countries": [
+      "French Polynesia"
+    ],
+    "countriesKr": [
+      "프랑스령 폴리네시아"
+    ],
+    "stops": [
+      {
+        "continent": "Oceania and Pacific",
+        "country": "French Polynesia",
+        "countryKr": "프랑스령 폴리네시아",
+        "cities": [
+          "Tahiti",
+          "Moorea island",
+          "Rangiroa"
+        ],
+        "note": "Humpback whales w/ JAE / Scuba diving - Humpback whales w/ JAE / Scuba diving w/ JAE @RDC"
+      }
+    ],
+    "cities": [
+      "Tahiti",
+      "Moorea island",
+      "Rangiroa"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "JAE",
+    "memo": "Humpback whales w/ JAE\nScuba diving - Humpback whales w/ JAE\nScuba diving w/ JAE @RDC",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-054",
+    "tripNo": 54,
+    "title": "일본 · Scuba diving / Trip w/ Choi J",
+    "startDate": "2025-12",
+    "endDate": "2025-12",
+    "year": 2025,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Japan"
+    ],
+    "countriesKr": [
+      "일본"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Japan",
+        "countryKr": "일본",
+        "cities": [
+          "Kawagoe",
+          "Chichijima",
+          "Fujikawaguchiko",
+          "Hakone"
+        ],
+        "note": "Scuba diving / Trip w/ Choi J"
+      }
+    ],
+    "cities": [
+      "Kawagoe",
+      "Chichijima",
+      "Fujikawaguchiko",
+      "Hakone"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "Choi J",
+    "memo": "Scuba diving / Trip w/ Choi J",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-055",
+    "tripNo": 55,
+    "title": "Raja Ampat 다이빙 여행",
+    "startDate": "2026-02",
+    "endDate": "2026-02",
+    "year": 2026,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Indonesia"
+    ],
+    "countriesKr": [
+      "인도네시아"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Indonesia",
+        "countryKr": "인도네시아",
+        "cities": [
+          "Raja Ampat",
+          "Jakarta"
+        ],
+        "note": "Scuba diving - Liveaboard Private charter w/ 12ppl"
+      }
+    ],
+    "cities": [
+      "Raja Ampat",
+      "Jakarta"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "12ppl",
+    "memo": "Scuba diving - Liveaboard Private charter w/ 12ppl",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-056",
+    "tripNo": 56,
+    "title": "베트남 · Family trip *Mom 70th B-day",
+    "startDate": "2026-07",
+    "endDate": "2026-07",
+    "year": 2026,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Vietnam"
+    ],
+    "countriesKr": [
+      "베트남"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Vietnam",
+        "countryKr": "베트남",
+        "cities": [
+          "Da Lat",
+          "Nha Trang"
+        ],
+        "note": "Family trip *Mom 70th B-day"
+      }
+    ],
+    "cities": [
+      "Da Lat",
+      "Nha Trang"
+    ],
+    "tripType": "Family",
+    "companion": "Family",
+    "memo": "Family trip *Mom 70th B-day",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-057",
+    "tripNo": 57,
+    "title": "일본 · Trip w/ TW",
+    "startDate": "2026-08",
+    "endDate": "2026-08",
+    "year": 2026,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Japan"
+    ],
+    "countriesKr": [
+      "일본"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Japan",
+        "countryKr": "일본",
+        "cities": [
+          "Tsushima"
+        ],
+        "note": "Trip w/ TW"
+      }
+    ],
+    "cities": [
+      "Tsushima"
+    ],
+    "tripType": "Leisure",
+    "companion": "TW",
+    "memo": "Trip w/ TW",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-058",
+    "tripNo": 58,
+    "title": "시파단 다이빙 여행",
+    "startDate": "2026-09",
+    "endDate": "2026-09",
+    "year": 2026,
+    "continents": [
+      "Asia"
+    ],
+    "countries": [
+      "Malaysia"
+    ],
+    "countriesKr": [
+      "말레이시아"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "Malaysia",
+        "countryKr": "말레이시아",
+        "cities": [
+          "Semporna",
+          "Sipadan Kapalai Dive Resort",
+          "Kuala Lumpur"
+        ],
+        "note": "Scuba diving @Sipadan w/TW"
+      }
+    ],
+    "cities": [
+      "Semporna",
+      "Sipadan Kapalai Dive Resort",
+      "Kuala Lumpur"
+    ],
+    "tripType": "Diving & Ocean",
+    "companion": "TW",
+    "memo": "Scuba diving @Sipadan w/TW",
+    "photos": [
+      "images/seed/trp-058-1.jpg"
+    ],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  },
+  {
+    "id": "TRP-059",
+    "tripNo": 59,
+    "title": "중국 · 스페인 자유여행",
+    "startDate": "2026-12",
+    "endDate": "2027-01",
+    "year": 2026,
+    "continents": [
+      "Asia",
+      "Europe"
+    ],
+    "countries": [
+      "China",
+      "Spain"
+    ],
+    "countriesKr": [
+      "중국",
+      "스페인"
+    ],
+    "stops": [
+      {
+        "continent": "Asia",
+        "country": "China",
+        "countryKr": "중국",
+        "cities": [
+          "Shanghai"
+        ],
+        "note": "Trip w/TW"
+      },
+      {
+        "continent": "Europe",
+        "country": "Spain",
+        "countryKr": "스페인",
+        "cities": [
+          "Barcelona",
+          "Seville",
+          "Setenil",
+          "Ronda",
+          "Malaga",
+          "Frigiliana",
+          "Nerja",
+          "Granada",
+          "Madrid",
+          "Toledo"
+        ],
+        "note": "Trip w/TW"
+      }
+    ],
+    "cities": [
+      "Shanghai",
+      "Barcelona",
+      "Seville",
+      "Setenil",
+      "Ronda",
+      "Malaga",
+      "Frigiliana",
+      "Nerja",
+      "Granada",
+      "Madrid",
+      "Toledo"
+    ],
+    "tripType": "Leisure",
+    "companion": "TW",
+    "memo": "Trip w/TW",
+    "photos": [],
+    "diaryEntries": [],
+    "highlights": [],
+    "visitedCountry": true,
+    "visitedCity": true,
+    "lastUpdated": "2026-11-19 (v0.12)"
+  }
+]

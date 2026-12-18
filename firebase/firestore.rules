@@ -1,0 +1,33 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // 1. User Passport Profile (owner full access; public passport optional read)
+    match /users/{userId} {
+      allow read: if isOwner(userId) || resource.data.profile.isPublicPassport == true;
+      allow create, update: if isOwner(userId);
+      allow delete: if false;
+
+      // 2. Country/City Checklist & Living Places
+      match /checklists/{docId} {
+        allow read: if isOwner(userId) ||
+          get(/databases/$(database)/documents/users/$(userId)).data.profile.isPublicPassport == true;
+        allow write: if isOwner(userId);
+      }
+
+      // 3. Individual Travel Journeys & Diary Entries
+      match /journeys/{journeyId} {
+        allow read: if isOwner(userId) || resource.data.isPublic == true;
+        allow create, update, delete: if isOwner(userId);
+      }
+    }
+  }
+}

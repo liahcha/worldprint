@@ -1,0 +1,3555 @@
+[
+  {
+    "continent": "Asia",
+    "country": "South Korea",
+    "countryKr": "대한민국",
+    "iso": "410",
+    "cities": [
+      "Seoul",
+      "Busan",
+      "Jeju",
+      "Gyeongju",
+      "Gangneung",
+      "Yeosu",
+      "Incheon",
+      "Daegu",
+      "Daejeon",
+      "Gwangju",
+      "Ulsan",
+      "Suwon",
+      "Jeonju",
+      "Sokcho",
+      "Andong",
+      "Tongyeong",
+      "Geoje",
+      "Pohang",
+      "Chuncheon",
+      "Suncheon",
+      "Mokpo",
+      "Ulleungdo",
+      "Dokdo",
+      "Boryeong",
+      "Taean",
+      "Yangyang",
+      "Pyeongchang",
+      "Namhae",
+      "Boseong",
+      "Damyang",
+      "Buyeo",
+      "Gongju",
+      "Sejong"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Japan",
+    "countryKr": "일본",
+    "iso": "392",
+    "cities": [
+      "Tokyo",
+      "Osaka",
+      "Kyoto",
+      "Fukuoka",
+      "Sapporo",
+      "Okinawa",
+      "Nagoya",
+      "Yonaguni",
+      "Hakone",
+      "Kanazawa",
+      "Nagasaki",
+      "Tsushima",
+      "Ogasawara",
+      "Hakata",
+      "Beppu(Oita)",
+      "Shimonoseki(Yamaguchi)",
+      "Yufuin(Oita)",
+      "Tateyama",
+      "Kanajawa",
+      "Shirakawa",
+      "(Tateyama kurobe alpine route)",
+      "Saga",
+      "Karatsu",
+      "Ookawachiyama",
+      "Dakeo",
+      "Ureshino",
+      "Kashima",
+      "Tara",
+      "Aguni Island",
+      "Kawagoe",
+      "Chichijima",
+      "Fujikawaguchiko",
+      "Yokohama",
+      "Kobe",
+      "Hiroshima",
+      "Sendai",
+      "Nara",
+      "Nikko",
+      "Kamakura",
+      "Takayama",
+      "Shirakawa-go",
+      "Matsumoto",
+      "Karuizawa",
+      "Beppu",
+      "Yufuin",
+      "Kagoshima",
+      "Kumamoto",
+      "Miyazaki",
+      "Matsuyama",
+      "Takamatsu",
+      "Okayama",
+      "Kurashiki",
+      "Tottori",
+      "Matsue",
+      "Aomori",
+      "Akita",
+      "Morioka",
+      "Yamagata",
+      "Niigata",
+      "Toyama",
+      "Fukui",
+      "Otaru",
+      "Hakodate",
+      "Furano",
+      "Biei",
+      "Asahikawa",
+      "Kushiro",
+      "Ishigaki",
+      "Miyakojima",
+      "Kerama",
+      "Zamami",
+      "Yakushima",
+      "Amami Oshima",
+      "Izu",
+      "Atami"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "China",
+    "countryKr": "중국",
+    "iso": "156",
+    "cities": [
+      "Beijing",
+      "Shanghai",
+      "Qingdao",
+      "Xi'an",
+      "Chengdu",
+      "Zhangjiajie",
+      "Guilin",
+      "Yanji",
+      "Shenzhen",
+      "Guangzhou",
+      "Hangzhou",
+      "Suzhou",
+      "Nanjing",
+      "Chongqing",
+      "Wuhan",
+      "Xiamen",
+      "Dalian",
+      "Harbin",
+      "Kunming",
+      "Lijiang",
+      "Shangri-La",
+      "Dali",
+      "Lhasa",
+      "Urumqi",
+      "Kashgar",
+      "Dunhuang",
+      "Huangshan",
+      "Sanya",
+      "Zhuhai",
+      "Tianjin",
+      "Shenyang",
+      "Changchun",
+      "Jinan",
+      "Zhengzhou",
+      "Changsha",
+      "Fuzhou",
+      "Ningbo",
+      "Wuxi",
+      "Hefei",
+      "Guiyang",
+      "Nanning",
+      "Yangshuo",
+      "Jiuzhaigou",
+      "Pingyao",
+      "Luoyang",
+      "Datong",
+      "Wuyishan"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Taiwan",
+    "countryKr": "대만",
+    "iso": "158",
+    "cities": [
+      "Taipei",
+      "New Taipei",
+      "Kaohsiung",
+      "Taichung",
+      "Tainan",
+      "Hualien",
+      "Penghu",
+      "Jiufen",
+      "Long Dong",
+      "Jioufen",
+      "Keelung",
+      "Yilan",
+      "Taitung",
+      "Kenting",
+      "Alishan",
+      "Sun Moon Lake",
+      "Green Island",
+      "Orchid Island",
+      "Xiao Liuqiu",
+      "Kinmen",
+      "Matsu",
+      "Tamsui",
+      "Beitou",
+      "Wulai",
+      "Taroko",
+      "Chiayi",
+      "Changhua",
+      "Lukang",
+      "Pingtung"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Hong Kong",
+    "countryKr": "홍콩",
+    "iso": "344",
+    "cities": [
+      "Hong Kong Island",
+      "Kowloon",
+      "Lantau Island",
+      "Hong Kong",
+      "Central",
+      "Tsim Sha Tsui",
+      "Causeway Bay",
+      "Mong Kok",
+      "Stanley",
+      "Repulse Bay",
+      "Sai Kung",
+      "Lamma Island",
+      "Cheung Chau",
+      "Tai O",
+      "Victoria Peak"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Macau",
+    "countryKr": "마카오",
+    "iso": "446",
+    "cities": [
+      "Macau Peninsula",
+      "Taipa",
+      "Cotai",
+      "Macau"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Mongolia",
+    "countryKr": "몽골",
+    "iso": "496",
+    "cities": [
+      "Ulaanbaatar",
+      "Terelj",
+      "Gobi Desert",
+      "Khuvsgul",
+      "Kharkhorin",
+      "Dalanzadgad",
+      "Murun",
+      "Olgii",
+      "Darkhan",
+      "Erdenet",
+      "Khustain Nuruu"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Vietnam",
+    "countryKr": "베트남",
+    "iso": "704",
+    "cities": [
+      "Hanoi",
+      "Ho Chi Minh",
+      "Da Nang",
+      "Hoi An",
+      "Nha Trang",
+      "Da Lat",
+      "Phu Quoc",
+      "Ha Long Bay",
+      "Sapa",
+      "Ha Rong Bay",
+      "Đồng Tháp",
+      "Hue",
+      "Mui Ne",
+      "Vung Tau",
+      "Can Tho",
+      "Ninh Binh",
+      "Cat Ba",
+      "Con Dao",
+      "Quy Nhon",
+      "Phan Thiet",
+      "Ha Giang",
+      "Mai Chau",
+      "Moc Chau",
+      "Dong Thap",
+      "Ben Tre",
+      "Phu Yen",
+      "Buon Ma Thuot",
+      "Pleiku",
+      "Cao Bang"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Thailand",
+    "countryKr": "태국",
+    "iso": "764",
+    "cities": [
+      "Bangkok",
+      "Chiang Mai",
+      "Phuket",
+      "Krabi",
+      "Similan",
+      "Pattaya",
+      "Koh Samui",
+      "Koh Tao",
+      "Ayutthaya",
+      "Pucket",
+      "Similan Island",
+      "Similan NP",
+      "Krabi - Tonsai",
+      "Railay",
+      "PhraNang beach",
+      "Hua Hin",
+      "Kanchanaburi",
+      "Sukhothai",
+      "Chiang Rai",
+      "Pai",
+      "Mae Hong Son",
+      "Koh Phi Phi",
+      "Koh Lanta",
+      "Koh Lipe",
+      "Koh Phangan",
+      "Koh Chang",
+      "Koh Kood",
+      "Khao Lak",
+      "Khao Sok",
+      "Surin Islands",
+      "Richelieu Rock",
+      "Surat Thani",
+      "Hat Yai",
+      "Udon Thani",
+      "Khon Kaen",
+      "Rayong",
+      "Chanthaburi",
+      "Lopburi",
+      "Nakhon Pathom"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Philippines",
+    "countryKr": "필리핀",
+    "iso": "608",
+    "cities": [
+      "Manila",
+      "Cebu",
+      "Bohol",
+      "Boracay",
+      "Palawan",
+      "El Nido",
+      "Coron",
+      "Anilao",
+      "Malapascua",
+      "Moalboal",
+      "Puerto Galera",
+      "Siargao",
+      "Cebu city",
+      "Mabini (Anilao)",
+      "Malapascua island",
+      "Sabang Beach",
+      "Batangas",
+      "Davao",
+      "Iloilo",
+      "Bacolod",
+      "Dumaguete",
+      "Siquijor",
+      "Camiguin",
+      "Apo Island",
+      "Donsol",
+      "Tubbataha",
+      "Apo Reef",
+      "Subic Bay",
+      "Baguio",
+      "Sagada",
+      "Vigan",
+      "Batanes",
+      "Clark",
+      "Tagaytay",
+      "Legazpi",
+      "Bantayan",
+      "Panglao",
+      "Mactan",
+      "Oslob",
+      "Balicasag",
+      "Ticao",
+      "Mabini"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Malaysia",
+    "countryKr": "말레이시아",
+    "iso": "458",
+    "cities": [
+      "Kuala Lumpur",
+      "Kota Kinabalu",
+      "Semporna",
+      "Sipadan",
+      "Penang",
+      "Langkawi",
+      "Malacca",
+      "Gunung Mulu",
+      "Gunung Mulu NP",
+      "Sipadan Kapalai Dive Resort",
+      "Johor Bahru",
+      "Ipoh",
+      "Kuching",
+      "Miri",
+      "Sandakan",
+      "Tawau",
+      "Mabul",
+      "Kapalai",
+      "Mataking",
+      "Layang-Layang",
+      "Tioman Island",
+      "Perhentian Islands",
+      "Redang Island",
+      "Cameron Highlands",
+      "Genting Highlands",
+      "Putrajaya",
+      "Alor Setar",
+      "Kuantan",
+      "Kuala Terengganu",
+      "Labuan",
+      "Taman Negara",
+      "Bako NP"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Singapore",
+    "countryKr": "싱가포르",
+    "iso": "702",
+    "cities": [
+      "Singapore",
+      "Sentosa"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Indonesia",
+    "countryKr": "인도네시아",
+    "iso": "360",
+    "cities": [
+      "Jakarta",
+      "Bali",
+      "Nusa Penida",
+      "Komodo",
+      "Labuan Bajo",
+      "Raja Ampat",
+      "Yogyakarta",
+      "Lombok",
+      "Bunaken",
+      "Komodo NP",
+      "Surabaya",
+      "Bandung",
+      "Medan",
+      "Makassar",
+      "Semarang",
+      "Ubud",
+      "Seminyak",
+      "Canggu",
+      "Uluwatu",
+      "Sanur",
+      "Amed",
+      "Tulamben",
+      "Menjangan",
+      "Gili Trawangan",
+      "Gili Air",
+      "Gili Meno",
+      "Bromo",
+      "Ijen",
+      "Lake Toba",
+      "Banda Neira",
+      "Alor",
+      "Wakatobi",
+      "Derawan",
+      "Lembeh",
+      "Manado",
+      "Bangka",
+      "Sumba",
+      "Flores",
+      "Sumbawa",
+      "Belitung",
+      "Bintan",
+      "Batam",
+      "Halmahera",
+      "Triton Bay",
+      "Cenderawasih Bay"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Cambodia",
+    "countryKr": "캄보디아",
+    "iso": "116",
+    "cities": [
+      "Siem Reap",
+      "Angkor Wat",
+      "Phnom Penh",
+      "Sihanoukville",
+      "Koh Rong",
+      "Battambang",
+      "Kampot",
+      "Kep",
+      "Koh Rong Samloem",
+      "Mondulkiri",
+      "Ratanakiri",
+      "Kratie",
+      "Preah Vihear",
+      "Banlung"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Laos",
+    "countryKr": "라오스",
+    "iso": "418",
+    "cities": [
+      "Vientiane",
+      "Luang Prabang",
+      "Vang Vieng",
+      "Pakse",
+      "Savannakhet",
+      "Thakhek",
+      "Nong Khiaw",
+      "Muang Ngoi",
+      "Si Phan Don",
+      "Champasak",
+      "Phonsavan",
+      "Luang Namtha",
+      "Huay Xai"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Myanmar",
+    "countryKr": "미얀마",
+    "iso": "104",
+    "cities": [
+      "Yangon",
+      "Bagan",
+      "Mandalay",
+      "Inle Lake",
+      "Ngapali",
+      "Hsipaw",
+      "Kalaw",
+      "Pyin Oo Lwin",
+      "Hpa-An",
+      "Mawlamyine",
+      "Myeik Archipelago",
+      "Mergui",
+      "Naypyidaw",
+      "Mrauk U"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Brunei",
+    "countryKr": "브루나이",
+    "iso": "096",
+    "cities": [
+      "Bandar Seri Begawan"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Timor-Leste",
+    "countryKr": "동티모르",
+    "iso": "626",
+    "cities": [
+      "Dili",
+      "Atauro Island"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "India",
+    "countryKr": "인도",
+    "iso": "356",
+    "cities": [
+      "New Delhi",
+      "Mumbai",
+      "Jaipur",
+      "Agra",
+      "Varanasi",
+      "Goa",
+      "Ladakh",
+      "Kerala",
+      "Udaipur",
+      "Bengaluru",
+      "Chennai",
+      "Kolkata",
+      "Hyderabad",
+      "Pune",
+      "Ahmedabad",
+      "Kochi",
+      "Munnar",
+      "Alleppey",
+      "Rishikesh",
+      "Haridwar",
+      "Dharamshala",
+      "Manali",
+      "Shimla",
+      "Leh",
+      "Srinagar",
+      "Amritsar",
+      "Jodhpur",
+      "Jaisalmer",
+      "Pushkar",
+      "Khajuraho",
+      "Hampi",
+      "Mysore",
+      "Ooty",
+      "Darjeeling",
+      "Gangtok",
+      "Shillong",
+      "Andaman Islands",
+      "Havelock Island",
+      "Lakshadweep",
+      "Pondicherry",
+      "Varkala"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Nepal",
+    "countryKr": "네팔",
+    "iso": "524",
+    "cities": [
+      "Kathmandu",
+      "Pokhara",
+      "Langtang",
+      "Lukla",
+      "Annapurna",
+      "Chitwan",
+      "Lang tang himalaya",
+      "Kyanjin-Gompa",
+      "Bhaktapur",
+      "Patan",
+      "Nagarkot",
+      "Bandipur",
+      "Lumbini",
+      "Mustang",
+      "Jomsom",
+      "Namche Bazaar",
+      "Everest Base Camp",
+      "Gokyo",
+      "Manaslu",
+      "Mardi Himal",
+      "Gosaikunda",
+      "Ilam",
+      "Janakpur"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Sri Lanka",
+    "countryKr": "스리랑카",
+    "iso": "144",
+    "cities": [
+      "Colombo",
+      "Kandy",
+      "Galle",
+      "Sigiriya",
+      "Ella",
+      "Mirissa",
+      "Negombo",
+      "Anuradhapura",
+      "Polonnaruwa",
+      "Dambulla",
+      "Nuwara Eliya",
+      "Trincomalee",
+      "Arugam Bay",
+      "Yala NP",
+      "Unawatuna",
+      "Hikkaduwa",
+      "Bentota",
+      "Jaffna",
+      "Adams Peak",
+      "Udawalawe"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Maldives",
+    "countryKr": "몰디브",
+    "iso": "462",
+    "cities": [
+      "Male",
+      "Maafushi",
+      "Ari Atoll",
+      "Baa Atoll",
+      "Hulhumale",
+      "Dhigurah",
+      "Thulusdhoo",
+      "Rasdhoo",
+      "Fuvahmulah",
+      "Addu Atoll",
+      "Vaavu Atoll",
+      "Meemu Atoll",
+      "Lhaviyani Atoll",
+      "Noonu Atoll",
+      "Raa Atoll",
+      "Hanifaru Bay"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Bangladesh",
+    "countryKr": "방글라데시",
+    "iso": "050",
+    "cities": [
+      "Dhaka",
+      "Chittagong",
+      "Cox's Bazar",
+      "Sylhet",
+      "Bangladesh"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Bhutan",
+    "countryKr": "부탄",
+    "iso": "064",
+    "cities": [
+      "Thimphu",
+      "Paro",
+      "Punakha"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Pakistan",
+    "countryKr": "파키스탄",
+    "iso": "586",
+    "cities": [
+      "Islamabad",
+      "Lahore",
+      "Hunza Valley",
+      "Skardu",
+      "Karachi"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Afghanistan",
+    "countryKr": "아프가니스탄",
+    "iso": "004",
+    "cities": [
+      "Kabul",
+      "Bamiyan"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Kazakhstan",
+    "countryKr": "카자흐스탄",
+    "iso": "398",
+    "cities": [
+      "Almaty",
+      "Astana",
+      "Shymkent",
+      "Aktau",
+      "Atyrau",
+      "Turkistan",
+      "Karaganda",
+      "Charyn Canyon",
+      "Kolsai Lakes",
+      "Big Almaty Lake",
+      "Burabay"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Uzbekistan",
+    "countryKr": "우즈베키스탄",
+    "iso": "860",
+    "cities": [
+      "Tashkent",
+      "Samarkand",
+      "Bukhara",
+      "Khiva",
+      "Nukus",
+      "Fergana",
+      "Kokand",
+      "Andijan",
+      "Termez",
+      "Shahrisabz",
+      "Urgench",
+      "Moynaq"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Kyrgyzstan",
+    "countryKr": "키르기스스탄",
+    "iso": "417",
+    "cities": [
+      "Bishkek",
+      "Issyk-Kul",
+      "Karakol",
+      "Osh"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Tajikistan",
+    "countryKr": "타지키스탄",
+    "iso": "762",
+    "cities": [
+      "Dushanbe",
+      "Kamarob",
+      "Pamir",
+      "Khujand"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Turkmenistan",
+    "countryKr": "투르크메니스탄",
+    "iso": "795",
+    "cities": [
+      "Ashgabat",
+      "Darvaza"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Turkey",
+    "countryKr": "튀르키예",
+    "iso": "792",
+    "cities": [
+      "Istanbul",
+      "Cappadocia",
+      "Antalya",
+      "Pamukkale",
+      "Izmir",
+      "Fethiye",
+      "Ankara",
+      "Bursa",
+      "Bodrum",
+      "Marmaris",
+      "Kusadasi",
+      "Ephesus",
+      "Oludeniz",
+      "Kas",
+      "Kalkan",
+      "Trabzon",
+      "Rize",
+      "Konya",
+      "Gaziantep",
+      "Sanliurfa",
+      "Mardin",
+      "Van",
+      "Erzurum",
+      "Canakkale",
+      "Troy",
+      "Safranbolu",
+      "Amasya",
+      "Alanya",
+      "Side",
+      "Cesme",
+      "Alacati"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Georgia",
+    "countryKr": "조지아",
+    "iso": "268",
+    "cities": [
+      "Tbilisi",
+      "Kazbegi",
+      "Batumi",
+      "Mestia",
+      "Kutaisi",
+      "Sighnaghi",
+      "Borjomi",
+      "Mtskheta",
+      "Gudauri",
+      "Ushguli",
+      "Telavi",
+      "Vardzia"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Armenia",
+    "countryKr": "아르메니아",
+    "iso": "051",
+    "cities": [
+      "Yerevan",
+      "Dilijan",
+      "Lake Sevan"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Azerbaijan",
+    "countryKr": "아제르바이잔",
+    "iso": "031",
+    "cities": [
+      "Baku",
+      "Sheki",
+      "Gabala"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "United Arab Emirates",
+    "countryKr": "아랍에미리트",
+    "iso": "784",
+    "cities": [
+      "Dubai",
+      "Abu Dhabi",
+      "Sharjah",
+      "Ras Al Khaimah",
+      "Fujairah",
+      "Ajman",
+      "Al Ain",
+      "Khor Fakkan",
+      "Hatta"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Qatar",
+    "countryKr": "카타르",
+    "iso": "634",
+    "cities": [
+      "Doha"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Saudi Arabia",
+    "countryKr": "사우디아라비아",
+    "iso": "682",
+    "cities": [
+      "Riyadh",
+      "Jeddah",
+      "AlUla"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Oman",
+    "countryKr": "오만",
+    "iso": "512",
+    "cities": [
+      "Muscat",
+      "Nizwa",
+      "Salalah",
+      "Wahiba Sands",
+      "Sur",
+      "Sohar",
+      "Khasab",
+      "Musandam",
+      "Jebel Akhdar",
+      "Jebel Shams",
+      "Daymaniyat Islands",
+      "Bimmah Sinkhole"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Jordan",
+    "countryKr": "요르단",
+    "iso": "400",
+    "cities": [
+      "Amman",
+      "Petra",
+      "Wadi Rum",
+      "Aqaba",
+      "Dead Sea",
+      "Jerash",
+      "Madaba",
+      "Ajloun",
+      "Dana",
+      "Karak",
+      "Mount Nebo"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Israel",
+    "countryKr": "이스라엘",
+    "iso": "376",
+    "cities": [
+      "Jerusalem",
+      "Tel Aviv",
+      "Eilat",
+      "Haifa"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Palestine",
+    "countryKr": "팔레스타인",
+    "iso": "275",
+    "cities": [
+      "Bethlehem",
+      "Ramallah"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Lebanon",
+    "countryKr": "레바논",
+    "iso": "422",
+    "cities": [
+      "Beirut",
+      "Byblos",
+      "Baalbek"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Cyprus",
+    "countryKr": "키프로스",
+    "iso": "196",
+    "cities": [
+      "Nicosia",
+      "Limassol",
+      "Paphos",
+      "Larnaca"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Kuwait",
+    "countryKr": "쿠웨이트",
+    "iso": "414",
+    "cities": [
+      "Kuwait City"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Bahrain",
+    "countryKr": "바레인",
+    "iso": "048",
+    "cities": [
+      "Manama"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Iran",
+    "countryKr": "이란",
+    "iso": "364",
+    "cities": [
+      "Tehran",
+      "Isfahan",
+      "Shiraz",
+      "Yazd"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Iraq",
+    "countryKr": "이라크",
+    "iso": "368",
+    "cities": [
+      "Baghdad",
+      "Erbil"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Syria",
+    "countryKr": "시리아",
+    "iso": "760",
+    "cities": [
+      "Damascus",
+      "Aleppo"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "Yemen",
+    "countryKr": "예멘",
+    "iso": "887",
+    "cities": [
+      "Sanaa",
+      "Socotra"
+    ]
+  },
+  {
+    "continent": "Asia",
+    "country": "North Korea",
+    "countryKr": "북한",
+    "iso": "408",
+    "cities": [
+      "Pyongyang"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "France",
+    "countryKr": "프랑스",
+    "iso": "250",
+    "cities": [
+      "Paris",
+      "Nice",
+      "Lyon",
+      "Marseille",
+      "Bordeaux",
+      "Strasbourg",
+      "Mont Saint-Michel",
+      "Chamonix",
+      "Toulouse",
+      "Nantes",
+      "Lille",
+      "Rennes",
+      "Annecy",
+      "Avignon",
+      "Aix-en-Provence",
+      "Cannes",
+      "Antibes",
+      "Saint-Tropez",
+      "Colmar",
+      "Dijon",
+      "Reims",
+      "Rouen",
+      "Saint-Malo",
+      "Biarritz",
+      "Carcassonne",
+      "Lourdes",
+      "Versailles",
+      "Giverny",
+      "Loire Valley",
+      "Corsica",
+      "Ajaccio",
+      "Porto-Vecchio",
+      "Grenoble",
+      "Metz",
+      "Nancy",
+      "Montpellier",
+      "Nimes"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Italy",
+    "countryKr": "이탈리아",
+    "iso": "380",
+    "cities": [
+      "Roma",
+      "Firenze",
+      "Venezia",
+      "Milano",
+      "Napoli",
+      "Pisa",
+      "Amalfi",
+      "Dolomites",
+      "Sicily",
+      "Cinque Terre",
+      "Lucca",
+      "Murano Island",
+      "Burano Island",
+      "Trocello Island",
+      "Bologna",
+      "Verona",
+      "Turin",
+      "Genoa",
+      "Palermo",
+      "Catania",
+      "Taormina",
+      "Syracuse",
+      "Bari",
+      "Alberobello",
+      "Matera",
+      "Lecce",
+      "Sorrento",
+      "Positano",
+      "Capri",
+      "Ischia",
+      "Siena",
+      "San Gimignano",
+      "Perugia",
+      "Assisi",
+      "Orvieto",
+      "Ravenna",
+      "Padua",
+      "Trieste",
+      "Lake Como",
+      "Bellagio",
+      "Lake Garda",
+      "Sirmione",
+      "Cortina d'Ampezzo",
+      "Bolzano",
+      "Ortisei",
+      "Sardinia",
+      "Cagliari",
+      "Olbia",
+      "Parma",
+      "Modena",
+      "Murano",
+      "Burano"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Vatican City",
+    "countryKr": "바티칸 시국",
+    "iso": "336",
+    "cities": [
+      "Vatican City"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Switzerland",
+    "countryKr": "스위스",
+    "iso": "756",
+    "cities": [
+      "Interlaken",
+      "Zurich",
+      "Lucerne",
+      "Zermatt",
+      "Geneva",
+      "Bern",
+      "Basel",
+      "Grindelwald",
+      "Interlaken (Jungfrau)",
+      "Lauterbrunnen",
+      "Murren",
+      "Wengen",
+      "Brienz",
+      "Thun",
+      "Montreux",
+      "Lausanne",
+      "Vevey",
+      "Lugano",
+      "Locarno",
+      "St. Moritz",
+      "Davos",
+      "Chur",
+      "Andermatt",
+      "Appenzell",
+      "St. Gallen",
+      "Schaffhausen",
+      "Arosa",
+      "Saas-Fee",
+      "Engelberg",
+      "Kandersteg",
+      "Spiez",
+      "Gruyeres"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Spain",
+    "countryKr": "스페인",
+    "iso": "724",
+    "cities": [
+      "Barcelona",
+      "Madrid",
+      "Seville",
+      "Granada",
+      "Malaga",
+      "Ronda",
+      "Toledo",
+      "Valencia",
+      "San Sebastian",
+      "Mallorca",
+      "Tenerife",
+      "Setenil",
+      "Frigiliana",
+      "Nerja",
+      "Bilbao",
+      "Zaragoza",
+      "Cordoba",
+      "Cadiz",
+      "Marbella",
+      "Alicante",
+      "Murcia",
+      "Salamanca",
+      "Segovia",
+      "Avila",
+      "Burgos",
+      "Leon",
+      "Santiago de Compostela",
+      "A Coruna",
+      "Vigo",
+      "Oviedo",
+      "Gijon",
+      "Santander",
+      "Pamplona",
+      "Logrono",
+      "Girona",
+      "Tarragona",
+      "Sitges",
+      "Ibiza",
+      "Menorca",
+      "Gran Canaria",
+      "Lanzarote",
+      "Fuerteventura",
+      "La Palma",
+      "Cuenca",
+      "Caceres",
+      "Merida"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Portugal",
+    "countryKr": "포르투갈",
+    "iso": "620",
+    "cities": [
+      "Lisbon",
+      "Porto",
+      "Sintra",
+      "Faro",
+      "Madeira",
+      "Azores",
+      "Coimbra",
+      "Evora",
+      "Braga",
+      "Guimaraes",
+      "Aveiro",
+      "Obidos",
+      "Nazare",
+      "Cascais",
+      "Lagos",
+      "Albufeira",
+      "Tavira",
+      "Portimao",
+      "Funchal",
+      "Ponta Delgada",
+      "Setubal",
+      "Tomar",
+      "Viana do Castelo",
+      "Douro Valley"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "United Kingdom",
+    "countryKr": "영국",
+    "iso": "826",
+    "cities": [
+      "London",
+      "Edinburgh",
+      "Manchester",
+      "Oxford",
+      "Bath",
+      "Liverpool",
+      "Isle of Skye",
+      "Birmingham",
+      "Glasgow",
+      "Bristol",
+      "York",
+      "Cambridge",
+      "Brighton",
+      "Cardiff",
+      "Belfast",
+      "Inverness",
+      "Aberdeen",
+      "St Andrews",
+      "Fort William",
+      "Lake District",
+      "Cotswolds",
+      "Cornwall",
+      "St Ives",
+      "Devon",
+      "Plymouth",
+      "Canterbury",
+      "Dover",
+      "Stratford-upon-Avon",
+      "Windsor",
+      "Stonehenge",
+      "Newcastle",
+      "Leeds",
+      "Sheffield",
+      "Nottingham",
+      "Giant's Causeway"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Ireland",
+    "countryKr": "아일랜드",
+    "iso": "372",
+    "cities": [
+      "Dublin",
+      "Galway",
+      "Cork",
+      "Cliffs of Moher"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Germany",
+    "countryKr": "독일",
+    "iso": "276",
+    "cities": [
+      "Berlin",
+      "Munich",
+      "Frankfurt",
+      "Hamburg",
+      "Cologne",
+      "Heidelberg",
+      "Fussen",
+      "Dresden",
+      "Leipzig",
+      "Stuttgart",
+      "Nuremberg",
+      "Dusseldorf",
+      "Bremen",
+      "Hannover",
+      "Rothenburg ob der Tauber",
+      "Bamberg",
+      "Wurzburg",
+      "Regensburg",
+      "Augsburg",
+      "Freiburg",
+      "Baden-Baden",
+      "Konstanz",
+      "Garmisch-Partenkirchen",
+      "Berchtesgaden",
+      "Potsdam",
+      "Lubeck",
+      "Trier",
+      "Aachen",
+      "Bonn",
+      "Mainz",
+      "Wiesbaden",
+      "Sylt",
+      "Rugen"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Austria",
+    "countryKr": "오스트리아",
+    "iso": "040",
+    "cities": [
+      "Vienna",
+      "Salzburg",
+      "Hallstatt",
+      "Innsbruck",
+      "Graz",
+      "Linz",
+      "Klagenfurt",
+      "Bregenz",
+      "Zell am See",
+      "St. Wolfgang",
+      "Bad Ischl",
+      "Melk",
+      "Krems",
+      "Durnstein",
+      "Kitzbuhel",
+      "St. Anton",
+      "Sankt Gilgen",
+      "Schladming",
+      "Eisenstadt"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Netherlands",
+    "countryKr": "네덜란드",
+    "iso": "528",
+    "cities": [
+      "Amsterdam",
+      "Rotterdam",
+      "Utrecht",
+      "Giethoorn",
+      "The Hague",
+      "Delft",
+      "Haarlem",
+      "Leiden",
+      "Groningen",
+      "Maastricht",
+      "Eindhoven",
+      "Zaanse Schans",
+      "Volendam",
+      "Alkmaar",
+      "Gouda",
+      "Texel",
+      "Kinderdijk"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Belgium",
+    "countryKr": "벨기에",
+    "iso": "056",
+    "cities": [
+      "Brussels",
+      "Bruges",
+      "Ghent",
+      "Antwerp",
+      "Leuven",
+      "Mechelen",
+      "Namur",
+      "Dinant",
+      "Liege",
+      "Ostend",
+      "Ypres",
+      "Durbuy",
+      "Waterloo"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Luxembourg",
+    "countryKr": "룩셈부르크",
+    "iso": "442",
+    "cities": [
+      "Luxembourg City"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Czechia",
+    "countryKr": "체코",
+    "iso": "203",
+    "cities": [
+      "Prague",
+      "Cesky Krumlov",
+      "Brno",
+      "Karlovy Vary",
+      "Olomouc",
+      "Plzen",
+      "Kutna Hora",
+      "Telc",
+      "Mikulov",
+      "Ceske Budejovice",
+      "Liberec",
+      "Ostrava",
+      "Marienbad"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Hungary",
+    "countryKr": "헝가리",
+    "iso": "348",
+    "cities": [
+      "Budapest",
+      "Eger",
+      "Szentendre",
+      "Debrecen",
+      "Szeged",
+      "Pecs",
+      "Gyor",
+      "Balatonfured",
+      "Tihany",
+      "Heviz",
+      "Tokaj",
+      "Visegrad",
+      "Esztergom"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Poland",
+    "countryKr": "폴란드",
+    "iso": "616",
+    "cities": [
+      "Warsaw",
+      "Krakow",
+      "Gdansk",
+      "Wroclaw",
+      "Zakopane",
+      "Poznan",
+      "Lodz",
+      "Torun",
+      "Lublin",
+      "Sopot",
+      "Gdynia",
+      "Malbork",
+      "Wieliczka",
+      "Szczecin",
+      "Bialystok",
+      "Katowice"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Slovakia",
+    "countryKr": "슬로바키아",
+    "iso": "703",
+    "cities": [
+      "Bratislava",
+      "High Tatras",
+      "Kosice"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Slovenia",
+    "countryKr": "슬로베니아",
+    "iso": "705",
+    "cities": [
+      "Ljubljana",
+      "Lake Bled",
+      "Piran"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Croatia",
+    "countryKr": "크로아티아",
+    "iso": "191",
+    "cities": [
+      "Dubrovnik",
+      "Split",
+      "Zagreb",
+      "Plitvice",
+      "Zadar",
+      "Hvar",
+      "Rovinj",
+      "Pula",
+      "Porec",
+      "Rijeka",
+      "Opatija",
+      "Sibenik",
+      "Trogir",
+      "Korcula",
+      "Brac",
+      "Vis",
+      "Makarska",
+      "Krka NP",
+      "Osijek"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Greece",
+    "countryKr": "그리스",
+    "iso": "300",
+    "cities": [
+      "Athens",
+      "Santorini",
+      "Mykonos",
+      "Crete",
+      "Rhodes",
+      "Meteora",
+      "Thessaloniki",
+      "Nafplio",
+      "Delphi",
+      "Olympia",
+      "Corfu",
+      "Zakynthos",
+      "Kefalonia",
+      "Lefkada",
+      "Paros",
+      "Naxos",
+      "Milos",
+      "Ios",
+      "Syros",
+      "Kos",
+      "Chania",
+      "Heraklion",
+      "Rethymno",
+      "Skiathos",
+      "Hydra",
+      "Aegina",
+      "Kalymnos"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Norway",
+    "countryKr": "노르웨이",
+    "iso": "578",
+    "cities": [
+      "Oslo",
+      "Bergen",
+      "Tromso",
+      "Lofoten",
+      "Stavanger",
+      "Flam",
+      "Trondheim",
+      "Alesund",
+      "Geiranger",
+      "Svolvaer",
+      "Reine",
+      "Alta",
+      "Narvik",
+      "Bodo",
+      "Kristiansand",
+      "Lillehammer",
+      "Odda",
+      "Gudvangen",
+      "Svalbard",
+      "Longyearbyen",
+      "North Cape"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Sweden",
+    "countryKr": "스웨덴",
+    "iso": "752",
+    "cities": [
+      "Stockholm",
+      "Gothenburg",
+      "Kiruna",
+      "Malmo",
+      "Uppsala",
+      "Visby",
+      "Abisko",
+      "Lund",
+      "Helsingborg",
+      "Kalmar",
+      "Umea",
+      "Lulea",
+      "Are",
+      "Ostersund"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Denmark",
+    "countryKr": "덴마크",
+    "iso": "208",
+    "cities": [
+      "Copenhagen",
+      "Aarhus",
+      "Odense",
+      "Aalborg",
+      "Roskilde",
+      "Helsingor",
+      "Billund",
+      "Ribe",
+      "Skagen",
+      "Bornholm",
+      "Faroe Islands",
+      "Torshavn"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Finland",
+    "countryKr": "핀란드",
+    "iso": "246",
+    "cities": [
+      "Helsinki",
+      "Rovaniemi",
+      "Turku",
+      "Tampere",
+      "Oulu",
+      "Jyvaskyla",
+      "Kuopio",
+      "Porvoo",
+      "Savonlinna",
+      "Inari",
+      "Ivalo",
+      "Levi",
+      "Saariselka",
+      "Kemi",
+      "Mariehamn"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Iceland",
+    "countryKr": "아이슬란드",
+    "iso": "352",
+    "cities": [
+      "Reykjavik",
+      "Vik",
+      "Akureyri",
+      "Hofn",
+      "Golden Circle",
+      "Selfoss",
+      "Husavik",
+      "Seydisfjordur",
+      "Egilsstadir",
+      "Isafjordur",
+      "Stykkisholmur",
+      "Borgarnes",
+      "Hella",
+      "Kirkjubaejarklaustur",
+      "Myvatn",
+      "Jokulsarlon",
+      "Landmannalaugar",
+      "Blue Lagoon"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Estonia",
+    "countryKr": "에스토니아",
+    "iso": "233",
+    "cities": [
+      "Tallinn",
+      "Tartu"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Latvia",
+    "countryKr": "라트비아",
+    "iso": "428",
+    "cities": [
+      "Riga",
+      "Jurmala"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Lithuania",
+    "countryKr": "리투아니아",
+    "iso": "440",
+    "cities": [
+      "Vilnius",
+      "Kaunas",
+      "Trakai"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Russia",
+    "countryKr": "러시아",
+    "iso": "643",
+    "cities": [
+      "Moscow",
+      "Saint Petersburg",
+      "Vladivostok",
+      "Irkutsk",
+      "Lake Baikal",
+      "Kazan",
+      "Sochi",
+      "Novosibirsk",
+      "Yekaterinburg",
+      "Murmansk",
+      "Kamchatka",
+      "Petropavlovsk",
+      "Kaliningrad",
+      "Nizhny Novgorod",
+      "Suzdal",
+      "Yaroslavl",
+      "Altai",
+      "Sakhalin"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Ukraine",
+    "countryKr": "우크라이나",
+    "iso": "804",
+    "cities": [
+      "Kyiv",
+      "Lviv",
+      "Odesa"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Belarus",
+    "countryKr": "벨라루스",
+    "iso": "112",
+    "cities": [
+      "Minsk",
+      "Brest"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Romania",
+    "countryKr": "루마니아",
+    "iso": "642",
+    "cities": [
+      "Bucharest",
+      "Brasov",
+      "Sibiu",
+      "Cluj-Napoca"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Bulgaria",
+    "countryKr": "불가리아",
+    "iso": "100",
+    "cities": [
+      "Sofia",
+      "Plovdiv",
+      "Varna"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Serbia",
+    "countryKr": "세르비아",
+    "iso": "688",
+    "cities": [
+      "Belgrade",
+      "Novi Sad"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Bosnia and Herzegovina",
+    "countryKr": "보스니아 헤르체고비나",
+    "iso": "070",
+    "cities": [
+      "Sarajevo",
+      "Mostar"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Montenegro",
+    "countryKr": "몬테네그로",
+    "iso": "499",
+    "cities": [
+      "Kotor",
+      "Budva",
+      "Podgorica"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Albania",
+    "countryKr": "알바니아",
+    "iso": "008",
+    "cities": [
+      "Tirana",
+      "Saranda",
+      "Berat"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "North Macedonia",
+    "countryKr": "북마케도니아",
+    "iso": "807",
+    "cities": [
+      "Skopje",
+      "Ohrid"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Moldova",
+    "countryKr": "몰도바",
+    "iso": "498",
+    "cities": [
+      "Chisinau"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Malta",
+    "countryKr": "몰타",
+    "iso": "470",
+    "cities": [
+      "Valletta",
+      "Gozo",
+      "Mdina"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Monaco",
+    "countryKr": "모나코",
+    "iso": "492",
+    "cities": [
+      "Monte Carlo",
+      "Monaco-Ville"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Andorra",
+    "countryKr": "안도라",
+    "iso": "020",
+    "cities": [
+      "Andorra la Vella"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "Liechtenstein",
+    "countryKr": "리히텐슈타인",
+    "iso": "438",
+    "cities": [
+      "Vaduz"
+    ]
+  },
+  {
+    "continent": "Europe",
+    "country": "San Marino",
+    "countryKr": "산마리노",
+    "iso": "674",
+    "cities": [
+      "San Marino"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "USA",
+    "countryKr": "미국",
+    "iso": "840",
+    "cities": [
+      "New York",
+      "San Francisco",
+      "Los Angeles",
+      "Las Vegas",
+      "Grand Canyon",
+      "Seattle",
+      "Washington DC",
+      "San Diego",
+      "Chicago",
+      "Hawaii",
+      "Alaska",
+      "Miami",
+      "Boston",
+      "Houston",
+      "Detroit",
+      "San Jose",
+      "San Mateo",
+      "Santa Clara",
+      "Mountain View",
+      "Redwood City",
+      "Palo Alto",
+      "Los Altos",
+      "Stanford",
+      "Cupertino",
+      "Gilroy",
+      "New Jursey",
+      "Antelope Canyon",
+      "Horseshoe Bend",
+      "Washington DC (District of Columbia)",
+      "San Ramon",
+      "Austin",
+      "Dallas",
+      "Denver",
+      "Phoenix",
+      "Portland",
+      "Philadelphia",
+      "Atlanta",
+      "Orlando",
+      "New Orleans",
+      "Nashville",
+      "Salt Lake City",
+      "Santa Fe",
+      "Sedona",
+      "Moab",
+      "Yellowstone",
+      "Yosemite",
+      "Zion",
+      "Bryce Canyon",
+      "Joshua Tree",
+      "Napa Valley",
+      "Monterey",
+      "Carmel",
+      "Santa Barbara",
+      "Palm Springs",
+      "Key West",
+      "Savannah",
+      "Charleston",
+      "Honolulu",
+      "Maui",
+      "Kauai",
+      "Big Island",
+      "Anchorage",
+      "Fairbanks",
+      "Juneau",
+      "New Jersey",
+      "Lake Tahoe",
+      "Aspen",
+      "Jackson Hole"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Canada",
+    "countryKr": "캐나다",
+    "iso": "124",
+    "cities": [
+      "Vancouver",
+      "Toronto",
+      "Yellowknife",
+      "Montreal",
+      "Quebec City",
+      "Banff",
+      "Calgary",
+      "Victoria",
+      "Niagara Falls",
+      "Ottawa",
+      "Edmonton",
+      "Winnipeg",
+      "Halifax",
+      "St. John's",
+      "Whistler",
+      "Jasper",
+      "Lake Louise",
+      "Canmore",
+      "Kelowna",
+      "Tofino",
+      "Whitehorse",
+      "Churchill",
+      "Charlottetown",
+      "Mont-Tremblant",
+      "Kingston",
+      "Saskatoon",
+      "Regina",
+      "Moncton",
+      "Lunenburg"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Mexico",
+    "countryKr": "멕시코",
+    "iso": "484",
+    "cities": [
+      "Mexico City",
+      "Cancun",
+      "Playa del Carmen",
+      "Cozumel",
+      "Tulum",
+      "Oaxaca",
+      "Guadalajara",
+      "Los Cabos",
+      "Cozumel Island",
+      "Chichen Itza",
+      "Puerto Vallarta",
+      "Merida",
+      "San Miguel de Allende",
+      "Guanajuato",
+      "Puebla",
+      "Monterrey",
+      "La Paz",
+      "Cabo San Lucas",
+      "San Cristobal de las Casas",
+      "Palenque",
+      "Isla Mujeres",
+      "Holbox",
+      "Bacalar",
+      "Mazatlan",
+      "Acapulco",
+      "Veracruz",
+      "Campeche",
+      "Socorro Islands",
+      "Revillagigedo",
+      "Guadalupe Island",
+      "Baja California"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Cuba",
+    "countryKr": "쿠바",
+    "iso": "192",
+    "cities": [
+      "Havana",
+      "Varadero",
+      "Trinidad",
+      "Vinales"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Costa Rica",
+    "countryKr": "코스타리카",
+    "iso": "188",
+    "cities": [
+      "San Jose",
+      "La Fortuna",
+      "Monteverde",
+      "Manuel Antonio",
+      "Cocos Island"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Panama",
+    "countryKr": "파나마",
+    "iso": "591",
+    "cities": [
+      "Panama City",
+      "Bocas del Toro",
+      "San Blas"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Guatemala",
+    "countryKr": "과테말라",
+    "iso": "320",
+    "cities": [
+      "Antigua",
+      "Lake Atitlan",
+      "Tikal",
+      "Guatemala City"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Belize",
+    "countryKr": "벨리즈",
+    "iso": "084",
+    "cities": [
+      "Belize City",
+      "Ambergris Caye",
+      "Caye Caulker",
+      "Blue Hole"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Honduras",
+    "countryKr": "온두라스",
+    "iso": "340",
+    "cities": [
+      "Roatan",
+      "Utila",
+      "Copan",
+      "Tegucigalpa"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "El Salvador",
+    "countryKr": "엘살바도르",
+    "iso": "222",
+    "cities": [
+      "San Salvador",
+      "El Tunco"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Nicaragua",
+    "countryKr": "니카라과",
+    "iso": "558",
+    "cities": [
+      "Granada",
+      "Leon",
+      "Ometepe"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Jamaica",
+    "countryKr": "자메이카",
+    "iso": "388",
+    "cities": [
+      "Montego Bay",
+      "Kingston",
+      "Negril"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Dominican Republic",
+    "countryKr": "도미니카 공화국",
+    "iso": "214",
+    "cities": [
+      "Punta Cana",
+      "Santo Domingo"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Bahamas",
+    "countryKr": "바하마",
+    "iso": "044",
+    "cities": [
+      "Nassau",
+      "Exuma",
+      "Bimini"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Barbados",
+    "countryKr": "바베이도스",
+    "iso": "052",
+    "cities": [
+      "Bridgetown"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Trinidad and Tobago",
+    "countryKr": "트리니다드 토바고",
+    "iso": "780",
+    "cities": [
+      "Port of Spain",
+      "Tobago"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Haiti",
+    "countryKr": "아이티",
+    "iso": "332",
+    "cities": [
+      "Port-au-Prince"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Saint Lucia",
+    "countryKr": "세인트루시아",
+    "iso": "662",
+    "cities": [
+      "Castries",
+      "Soufriere"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Antigua and Barbuda",
+    "countryKr": "앤티가 바부다",
+    "iso": "028",
+    "cities": [
+      "St. John's"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Grenada",
+    "countryKr": "그레나다",
+    "iso": "308",
+    "cities": [
+      "St. George's"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Saint Kitts and Nevis",
+    "countryKr": "세인트키츠 네비스",
+    "iso": "659",
+    "cities": [
+      "Basseterre"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Saint Vincent and the Grenadines",
+    "countryKr": "세인트빈센트 그레나딘",
+    "iso": "670",
+    "cities": [
+      "Kingstown"
+    ]
+  },
+  {
+    "continent": "North America",
+    "country": "Dominica",
+    "countryKr": "도미니카 연방",
+    "iso": "212",
+    "cities": [
+      "Roseau"
+    ]
+  },
+  {
+    "continent": "South America",
+    "country": "Peru",
+    "countryKr": "페루",
+    "iso": "604",
+    "cities": [
+      "Lima",
+      "Cusco",
+      "Machu Picchu",
+      "Nasca",
+      "Ica",
+      "Arequipa",
+      "Puno",
+      "Huaraz",
+      "Trujillo",
+      "Chiclayo",
+      "Iquitos",
+      "Puerto Maldonado",
+      "Paracas",
+      "Huacachina",
+      "Ollantaytambo",
+      "Pisac",
+      "Aguas Calientes",
+      "Sacred Valley",
+      "Colca Canyon",
+      "Mancora",
+      "Cajamarca",
+      "Chachapoyas"
+    ]
+  },
+  {
+    "continent": "South America",
+    "country": "Ecuador",
+    "countryKr": "에콰도르",
+    "iso": "218",
+    "cities": [
+      "Quito",
+      "Galapagos",
+      "Santa Cruz Island",
+      "Isabela Island",
+      "Amazon Cuyabeno",
+      "Cuenca",
+      "Banos",
+      "Galapagos - Santa Cruz Island",
+      "Isbela Island",
+      "Floreana Island",
+      "Amazon - Cuyabeno Wildlife Reserve",
+      "Guayaquil",
+      "Otavalo",
+      "Mindo",
+      "Montanita",
+      "Puerto Lopez",
+      "Riobamba",
+      "Cotopaxi",
+      "Tena",
+      "Puyo",
+      "San Cristobal Island",
+      "Darwin & Wolf Islands",
+      "Vilcabamba"
+    ]
+  },
+  {
+    "continent": "South America",
+    "country": "Brazil",
+    "countryKr": "브라질",
+    "iso": "076",
+    "cities": [
+      "Rio de Janeiro",
+      "Sao Paulo",
+      "Iguazu Falls",
+      "Salvador",
+      "Manaus",
+      "Florianopolis",
+      "Brasilia",
+      "Belo Horizonte",
+      "Curitiba",
+      "Porto Alegre",
+      "Recife",
+      "Fortaleza",
+      "Natal",
+      "Paraty",
+      "Buzios",
+      "Ilha Grande",
+      "Ouro Preto",
+      "Bonito",
+      "Pantanal",
+      "Lencois Maranhenses",
+      "Fernando de Noronha",
+      "Jericoacoara",
+      "Gramado"
+    ]
+  },
+  {
+    "continent": "South America",
+    "country": "Argentina",
+    "countryKr": "아르헨티나",
+    "iso": "032",
+    "cities": [
+      "Buenos Aires",
+      "El Calafate",
+      "Ushuaia",
+      "Bariloche",
+      "Mendoza",
+      "Iguazu",
+      "Cordoba",
+      "Rosario",
+      "Salta",
+      "Jujuy",
+      "Puerto Madryn",
+      "El Chalten",
+      "Puerto Iguazu",
+      "Mar del Plata",
+      "Tigre",
+      "San Martin de los Andes",
+      "Cafayate",
+      "Peninsula Valdes"
+    ]
+  },
+  {
+    "continent": "South America",
+    "country": "Chile",
+    "countryKr": "칠레",
+    "iso": "152",
+    "cities": [
+      "Santiago",
+      "Atacama",
+      "Torres del Paine",
+      "Easter Island",
+      "Valparaiso",
+      "Puerto Natales",
+      "Valdivia",
+      "Puerto Varas",
+      "Puerto Montt",
+      "Punta Arenas",
+      "San Pedro de Atacama",
+      "Vina del Mar",
+      "La Serena",
+      "Chiloe",
+      "Arica",
+      "Iquique",
+      "Pucon",
+      "Coyhaique",
+      "Carretera Austral"
+    ]
+  },
+  {
+    "continent": "South America",
+    "country": "Bolivia",
+    "countryKr": "볼리비아",
+    "iso": "068",
+    "cities": [
+      "La Paz",
+      "Uyuni",
+      "Sucre",
+      "Copacabana",
+      "Santa Cruz",
+      "Potosi",
+      "Cochabamba",
+      "Rurrenabaque",
+      "Isla del Sol",
+      "Samaipata",
+      "Tupiza",
+      "Oruro",
+      "Tarija"
+    ]
+  },
+  {
+    "continent": "South America",
+    "country": "Colombia",
+    "countryKr": "콜롬비아",
+    "iso": "170",
+    "cities": [
+      "Bogota",
+      "Medellin",
+      "Cartagena",
+      "San Andres",
+      "Santa Marta",
+      "Cali",
+      "Barranquilla",
+      "Pereira",
+      "Salento",
+      "Guatape",
+      "Villa de Leyva",
+      "Popayan",
+      "Leticia",
+      "Tayrona",
+      "Providencia",
+      "Malpelo",
+      "Gorgona",
+      "Barichara",
+      "San Gil"
+    ]
+  },
+  {
+    "continent": "South America",
+    "country": "Uruguay",
+    "countryKr": "우루과이",
+    "iso": "858",
+    "cities": [
+      "Montevideo",
+      "Colonia del Sacramento",
+      "Punta del Este"
+    ]
+  },
+  {
+    "continent": "South America",
+    "country": "Paraguay",
+    "countryKr": "파라과이",
+    "iso": "600",
+    "cities": [
+      "Asuncion",
+      "Ciudad del Este"
+    ]
+  },
+  {
+    "continent": "South America",
+    "country": "Venezuela",
+    "countryKr": "베네수엘라",
+    "iso": "862",
+    "cities": [
+      "Caracas",
+      "Angel Falls",
+      "Los Roques"
+    ]
+  },
+  {
+    "continent": "South America",
+    "country": "Guyana",
+    "countryKr": "가이아나",
+    "iso": "328",
+    "cities": [
+      "Georgetown",
+      "Kaieteur Falls"
+    ]
+  },
+  {
+    "continent": "South America",
+    "country": "Suriname",
+    "countryKr": "수리남",
+    "iso": "740",
+    "cities": [
+      "Paramaribo"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Egypt",
+    "countryKr": "이집트",
+    "iso": "818",
+    "cities": [
+      "Cairo",
+      "Hurghada",
+      "Sharm El Sheikh",
+      "Dahab",
+      "Luxor",
+      "Aswan",
+      "Alexandria",
+      "Wadi-Qnai",
+      "Giza",
+      "Marsa Alam",
+      "El Gouna",
+      "Safaga",
+      "Nuweiba",
+      "Taba",
+      "St. Catherine",
+      "Mt. Sinai",
+      "Siwa Oasis",
+      "Bahariya Oasis",
+      "Fayoum",
+      "Port Said",
+      "Abu Simbel",
+      "Brothers Islands",
+      "Daedalus Reef"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "South Africa",
+    "countryKr": "남아프리카공화국",
+    "iso": "710",
+    "cities": [
+      "Cape Town",
+      "Johannesburg",
+      "Kruger NP",
+      "Durban",
+      "Garden Route",
+      "Pretoria",
+      "Stellenbosch",
+      "Franschhoek",
+      "Hermanus",
+      "Knysna",
+      "Plettenberg Bay",
+      "Port Elizabeth",
+      "Addo",
+      "Sodwana Bay",
+      "Aliwal Shoal",
+      "Protea Banks",
+      "Drakensberg",
+      "Blyde River Canyon",
+      "Mossel Bay",
+      "Oudtshoorn",
+      "Kimberley"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Tanzania",
+    "countryKr": "탄자니아",
+    "iso": "834",
+    "cities": [
+      "Kilimanjaro",
+      "Arusha",
+      "Serengeti",
+      "Zanzibar",
+      "Ngorongoro",
+      "Dar es Salaam",
+      "Kilimanjaro NP",
+      "Serengeti NP",
+      "Moshi",
+      "Tarangire",
+      "Lake Manyara",
+      "Mafia Island",
+      "Pemba Island",
+      "Stone Town",
+      "Nungwi",
+      "Paje",
+      "Mwanza",
+      "Dodoma",
+      "Ruaha",
+      "Selous"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Kenya",
+    "countryKr": "케냐",
+    "iso": "404",
+    "cities": [
+      "Nairobi",
+      "Maasai Mara",
+      "Mombasa",
+      "Amboseli",
+      "Hell's Gate NP",
+      "Nirobi",
+      "Diani Beach",
+      "Lamu",
+      "Malindi",
+      "Watamu",
+      "Nakuru",
+      "Naivasha",
+      "Kisumu",
+      "Samburu",
+      "Tsavo",
+      "Nanyuki",
+      "Mt. Kenya"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Ethiopia",
+    "countryKr": "에티오피아",
+    "iso": "231",
+    "cities": [
+      "Addis Ababa",
+      "Lalibela",
+      "Gondar",
+      "Danakil"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Namibia",
+    "countryKr": "나미비아",
+    "iso": "516",
+    "cities": [
+      "Windhoek",
+      "Sossusvlei",
+      "Swakopmund",
+      "Etosha NP",
+      "Walvis Bay",
+      "Luderitz",
+      "Fish River Canyon",
+      "Damaraland",
+      "Skeleton Coast",
+      "Spitzkoppe",
+      "Waterberg",
+      "Caprivi",
+      "Sesriem",
+      "Deadvlei"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Botswana",
+    "countryKr": "보츠와나",
+    "iso": "072",
+    "cities": [
+      "Maun",
+      "Okavango Delta",
+      "Chobe",
+      "Kasane",
+      "Gaborone",
+      "Chobe River",
+      "Gweta",
+      "Kalahari (Ghanzi)",
+      "Francistown",
+      "Ghanzi",
+      "Kalahari",
+      "Moremi",
+      "Savuti",
+      "Makgadikgadi",
+      "Nata",
+      "Tuli Block"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Zimbabwe",
+    "countryKr": "짐바브웨",
+    "iso": "716",
+    "cities": [
+      "Victoria Falls",
+      "Harare",
+      "Hwange NP"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Zambia",
+    "countryKr": "잠비아",
+    "iso": "894",
+    "cities": [
+      "Livingstone",
+      "Lusaka",
+      "South Luangwa"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Morocco",
+    "countryKr": "모로코",
+    "iso": "504",
+    "cities": [
+      "Marrakech",
+      "Casablanca",
+      "Fes",
+      "Chefchaouen",
+      "Sahara (Merzouga)",
+      "Rabat",
+      "Tangier",
+      "Essaouira",
+      "Agadir",
+      "Ouarzazate",
+      "Meknes",
+      "Tetouan",
+      "Ifrane",
+      "Todra Gorge",
+      "Dades Valley",
+      "Ait Benhaddou",
+      "Zagora"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Tunisia",
+    "countryKr": "튀니지",
+    "iso": "788",
+    "cities": [
+      "Tunis",
+      "Sidi Bou Said",
+      "Djerba"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Algeria",
+    "countryKr": "알제리",
+    "iso": "012",
+    "cities": [
+      "Algiers",
+      "Oran",
+      "Constantine"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Mauritius",
+    "countryKr": "모리셔스",
+    "iso": "480",
+    "cities": [
+      "Port Louis",
+      "Grand Baie",
+      "Le Morne"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Seychelles",
+    "countryKr": "세이셸",
+    "iso": "690",
+    "cities": [
+      "Mahe",
+      "Praslin",
+      "La Digue"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Madagascar",
+    "countryKr": "마다가스카르",
+    "iso": "450",
+    "cities": [
+      "Antananarivo",
+      "Morondava",
+      "Nosy Be"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Uganda",
+    "countryKr": "우간다",
+    "iso": "800",
+    "cities": [
+      "Kampala",
+      "Entebbe",
+      "Bwindi"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Rwanda",
+    "countryKr": "르완다",
+    "iso": "646",
+    "cities": [
+      "Kigali",
+      "Volcanoes NP"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Ghana",
+    "countryKr": "가나",
+    "iso": "288",
+    "cities": [
+      "Accra",
+      "Cape Coast",
+      "Kumasi"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Nigeria",
+    "countryKr": "나이지리아",
+    "iso": "566",
+    "cities": [
+      "Lagos",
+      "Abuja"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Senegal",
+    "countryKr": "세네갈",
+    "iso": "686",
+    "cities": [
+      "Dakar",
+      "Saint-Louis"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Mozambique",
+    "countryKr": "모잠비크",
+    "iso": "508",
+    "cities": [
+      "Maputo",
+      "Tofo",
+      "Bazaruto"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Angola",
+    "countryKr": "앙골라",
+    "iso": "024",
+    "cities": [
+      "Luanda"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Benin",
+    "countryKr": "베냉",
+    "iso": "204",
+    "cities": [
+      "Cotonou",
+      "Porto-Novo"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Burkina Faso",
+    "countryKr": "부르키나파소",
+    "iso": "854",
+    "cities": [
+      "Ouagadougou"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Burundi",
+    "countryKr": "부룬디",
+    "iso": "108",
+    "cities": [
+      "Bujumbura"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Cabo Verde",
+    "countryKr": "카보베르데",
+    "iso": "132",
+    "cities": [
+      "Praia",
+      "Sal"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Cameroon",
+    "countryKr": "카메룬",
+    "iso": "120",
+    "cities": [
+      "Yaounde",
+      "Douala"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Central African Republic",
+    "countryKr": "중앙아프리카공화국",
+    "iso": "140",
+    "cities": [
+      "Bangui"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Chad",
+    "countryKr": "차드",
+    "iso": "148",
+    "cities": [
+      "N'Djamena"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Comoros",
+    "countryKr": "코모로",
+    "iso": "174",
+    "cities": [
+      "Moroni"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Congo",
+    "countryKr": "콩고공화국",
+    "iso": "178",
+    "cities": [
+      "Brazzaville"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "DR Congo",
+    "countryKr": "콩고민주공화국",
+    "iso": "180",
+    "cities": [
+      "Kinshasa",
+      "Goma"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Cote d'Ivoire",
+    "countryKr": "코트디부아르",
+    "iso": "384",
+    "cities": [
+      "Abidjan",
+      "Yamoussoukro"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Djibouti",
+    "countryKr": "지부티",
+    "iso": "262",
+    "cities": [
+      "Djibouti City",
+      "Lake Assal"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Equatorial Guinea",
+    "countryKr": "적도기니",
+    "iso": "226",
+    "cities": [
+      "Malabo"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Eritrea",
+    "countryKr": "에리트레아",
+    "iso": "232",
+    "cities": [
+      "Asmara"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Eswatini",
+    "countryKr": "에스와티니",
+    "iso": "748",
+    "cities": [
+      "Mbabane"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Gabon",
+    "countryKr": "가봉",
+    "iso": "266",
+    "cities": [
+      "Libreville"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Gambia",
+    "countryKr": "감비아",
+    "iso": "270",
+    "cities": [
+      "Banjul"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Guinea",
+    "countryKr": "기니",
+    "iso": "324",
+    "cities": [
+      "Conakry"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Guinea-Bissau",
+    "countryKr": "기니비사우",
+    "iso": "624",
+    "cities": [
+      "Bissau"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Lesotho",
+    "countryKr": "레소토",
+    "iso": "426",
+    "cities": [
+      "Maseru"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Liberia",
+    "countryKr": "라이베리아",
+    "iso": "430",
+    "cities": [
+      "Monrovia"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Libya",
+    "countryKr": "리비아",
+    "iso": "434",
+    "cities": [
+      "Tripoli"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Malawi",
+    "countryKr": "말라위",
+    "iso": "454",
+    "cities": [
+      "Lilongwe",
+      "Lake Malawi"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Mali",
+    "countryKr": "말리",
+    "iso": "466",
+    "cities": [
+      "Bamako",
+      "Timbuktu"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Mauritania",
+    "countryKr": "모리타니",
+    "iso": "478",
+    "cities": [
+      "Nouakchott"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Niger",
+    "countryKr": "니제르",
+    "iso": "562",
+    "cities": [
+      "Niamey"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Sao Tome and Principe",
+    "countryKr": "상투메 프린시페",
+    "iso": "678",
+    "cities": [
+      "Sao Tome"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Sierra Leone",
+    "countryKr": "시에라리온",
+    "iso": "694",
+    "cities": [
+      "Freetown"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Somalia",
+    "countryKr": "소말리아",
+    "iso": "706",
+    "cities": [
+      "Mogadishu"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "South Sudan",
+    "countryKr": "남수단",
+    "iso": "728",
+    "cities": [
+      "Juba"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Sudan",
+    "countryKr": "수단",
+    "iso": "729",
+    "cities": [
+      "Khartoum",
+      "Port Sudan"
+    ]
+  },
+  {
+    "continent": "Africa",
+    "country": "Togo",
+    "countryKr": "토고",
+    "iso": "768",
+    "cities": [
+      "Lome"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "New Zealand",
+    "countryKr": "뉴질랜드",
+    "iso": "554",
+    "cities": [
+      "Auckland",
+      "Queenstown",
+      "Rotorua",
+      "Christchurch",
+      "Wellington",
+      "Wanaka",
+      "Lake Tekapo",
+      "Milford Sound",
+      "Mt. Cook",
+      "Waitomo",
+      "Matamata",
+      "Taupo",
+      "Arrowtown",
+      "Lake Pukaki",
+      "Fiordland - Milford Sound(Te Anau)",
+      "Franz Josef Glacier",
+      "Arthur's Pass",
+      "Hamilton",
+      "Tauranga",
+      "Napier",
+      "New Plymouth",
+      "Nelson",
+      "Abel Tasman",
+      "Kaikoura",
+      "Dunedin",
+      "Invercargill",
+      "Te Anau",
+      "Franz Josef",
+      "Fox Glacier",
+      "Bay of Islands",
+      "Paihia",
+      "Coromandel",
+      "Stewart Island",
+      "Poor Knights Islands",
+      "Akaroa",
+      "Hanmer Springs",
+      "Picton",
+      "Blenheim",
+      "Oamaru",
+      "Whangarei"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Australia",
+    "countryKr": "호주",
+    "iso": "036",
+    "cities": [
+      "Sydney",
+      "Melbourne",
+      "Brisbane",
+      "Cairns",
+      "Gold Coast",
+      "Perth",
+      "Uluru",
+      "Tasmania",
+      "Adelaide",
+      "Canberra",
+      "Darwin",
+      "Hobart",
+      "Byron Bay",
+      "Noosa",
+      "Whitsundays",
+      "Airlie Beach",
+      "Port Douglas",
+      "Townsville",
+      "Exmouth",
+      "Ningaloo Reef",
+      "Broome",
+      "Margaret River",
+      "Fremantle",
+      "Rottnest Island",
+      "Kangaroo Island",
+      "Barossa Valley",
+      "Blue Mountains",
+      "Great Ocean Road",
+      "Phillip Island",
+      "Launceston",
+      "Cradle Mountain",
+      "Kakadu",
+      "Alice Springs",
+      "Lord Howe Island",
+      "Great Barrier Reef",
+      "Sunshine Coast"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "French Polynesia",
+    "countryKr": "프랑스령 폴리네시아",
+    "iso": "258",
+    "cities": [
+      "Tahiti",
+      "Moorea",
+      "Rangiroa",
+      "Bora Bora",
+      "Fakarava",
+      "Moorea island",
+      "Papeete",
+      "Huahine",
+      "Raiatea",
+      "Taha'a",
+      "Tikehau",
+      "Maupiti",
+      "Nuku Hiva",
+      "Hiva Oa",
+      "Rurutu",
+      "Mangareva",
+      "Tetiaroa"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Guam",
+    "countryKr": "괌",
+    "iso": "316",
+    "cities": [
+      "Tumon",
+      "Hagatna",
+      "Guam",
+      "Tamuning",
+      "Dededo",
+      "Yigo",
+      "Inarajan",
+      "Umatac",
+      "Merizo",
+      "Ritidian Point",
+      "Apra Harbor",
+      "Two Lovers Point"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Northern Mariana Islands",
+    "countryKr": "북마리아나 제도 (사이판)",
+    "iso": "580",
+    "cities": [
+      "Saipan",
+      "Tinian",
+      "Rota",
+      "Garapan",
+      "Grotto",
+      "Managaha Island",
+      "Bird Island",
+      "Lau Lau Bay",
+      "San Jose",
+      "Songsong"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Palau",
+    "countryKr": "팔라우",
+    "iso": "585",
+    "cities": [
+      "Koror",
+      "Peleliu",
+      "Rock Islands",
+      "Melekeok",
+      "Airai",
+      "Babeldaob",
+      "Blue Corner",
+      "German Channel",
+      "Jellyfish Lake",
+      "Carp Island",
+      "Kayangel"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Fiji",
+    "countryKr": "피지",
+    "iso": "242",
+    "cities": [
+      "Nadi",
+      "Suva",
+      "Yasawa Islands",
+      "Taveuni",
+      "Denarau",
+      "Lautoka",
+      "Savusavu",
+      "Mamanuca Islands",
+      "Kadavu",
+      "Beqa Lagoon",
+      "Pacific Harbour",
+      "Coral Coast",
+      "Rakiraki"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Micronesia",
+    "countryKr": "미크로네시아 연방",
+    "iso": "583",
+    "cities": [
+      "Chuuk",
+      "Yap",
+      "Pohnpei"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Papua New Guinea",
+    "countryKr": "파푸아뉴기니",
+    "iso": "598",
+    "cities": [
+      "Port Moresby",
+      "Rabaul",
+      "Milne Bay"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Samoa",
+    "countryKr": "사모아",
+    "iso": "882",
+    "cities": [
+      "Apia",
+      "Savai'i"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Tonga",
+    "countryKr": "통가",
+    "iso": "776",
+    "cities": [
+      "Nuku'alofa",
+      "Vava'u"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Vanuatu",
+    "countryKr": "바누아투",
+    "iso": "548",
+    "cities": [
+      "Port Vila",
+      "Espiritu Santo",
+      "Tanna"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Solomon Islands",
+    "countryKr": "솔로몬 제도",
+    "iso": "090",
+    "cities": [
+      "Honiara",
+      "Gizo"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Kiribati",
+    "countryKr": "키리바시",
+    "iso": "296",
+    "cities": [
+      "Tarawa"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Marshall Islands",
+    "countryKr": "마셜 제도",
+    "iso": "584",
+    "cities": [
+      "Majuro",
+      "Bikini Atoll"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Nauru",
+    "countryKr": "나우루",
+    "iso": "520",
+    "cities": [
+      "Yaren"
+    ]
+  },
+  {
+    "continent": "Oceania and Pacific",
+    "country": "Tuvalu",
+    "countryKr": "투발루",
+    "iso": "798",
+    "cities": [
+      "Funafuti"
+    ]
+  }
+]

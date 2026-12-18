@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# OS / Editor
+.DS_Store
+*.log
+.vscode/*
+!.vscode/extensions.json
+
+# Legacy local HTML source reference (kept locally, data migrated to src/data/)
+Liah Travel Log*.html

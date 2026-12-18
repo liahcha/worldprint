@@ -1,0 +1,19 @@
+{
+  "name": "WorldPrint — 세계여행 발자국 & 여행 일기",
+  "short_name": "WorldPrint",
+  "description": "세계지도 체크리스트, 국가·도시 발자국 정리, 일기형 여행 로그 웹앱",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8F7F4",
+  "theme_color": "#0D6E7A",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
