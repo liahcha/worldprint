@@ -4,7 +4,6 @@ import {
   ChevronLeft,
   Cloud,
   Database,
-  Globe,
   Map,
   Plus,
   Smartphone,
@@ -66,9 +65,13 @@ export function Sidebar({
               type="button"
               onClick={onOpenProfileModal}
               title="프로필 & 서비스 모드 설정"
-              className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#0D6E7A] to-[#13909F] text-white flex items-center justify-center shrink-0 shadow-sm hover:opacity-95 transition"
+              className="w-10 h-10 rounded-xl overflow-hidden shrink-0 shadow-sm border border-[#0D6E7A]/20 hover:scale-[1.03] transition"
             >
-              <Globe className="w-5 h-5" />
+              <img
+                src={`${import.meta.env.BASE_URL}icons/icon-128.png`}
+                alt="WorldPrint 마스코트 아이콘"
+                className="w-full h-full object-cover"
+              />
             </button>
             {!collapsed && (
               <div className="min-w-0">

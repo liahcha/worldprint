@@ -1,4 +1,4 @@
-import { Database, Globe, Search, UserCircle2, X } from 'lucide-react';
+import { Database, Search, UserCircle2, X } from 'lucide-react';
 import type { FootprintStats, TravelerProfile, WorkspaceSlot } from '../types/travel';
 import type { ActiveTab } from './Sidebar';
 
@@ -49,10 +49,14 @@ export function TopHeader({
               <button
                 type="button"
                 onClick={onOpenProfileModal}
-                className="w-8 h-8 rounded-xl bg-gradient-to-br from-[#0D6E7A] to-[#13909F] text-white flex items-center justify-center shrink-0"
+                className="w-9 h-9 rounded-xl overflow-hidden shrink-0 shadow-xs border border-[#0D6E7A]/20"
                 aria-label="프로필 설정"
               >
-                <Globe className="w-4 h-4" />
+                <img
+                  src={`${import.meta.env.BASE_URL}icons/icon-128.png`}
+                  alt="WorldPrint"
+                  className="w-full h-full object-cover"
+                />
               </button>
               <div className="min-w-0">
                 <div className="flex items-center gap-1.5">
